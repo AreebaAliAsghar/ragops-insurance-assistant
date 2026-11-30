@@ -1,0 +1,7 @@
+# Always use LF line endings (files run inside Linux Docker containers)
+* text=auto eol=lf
+
+# Binary files - never touch
+*.pdf binary
+*.png binary
+*.jpg binary

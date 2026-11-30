@@ -1,0 +1,19 @@
+# Secrets
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Local runtime data
+qdrant_storage/
+.fastembed_cache/
+*.log
+
+# Evaluation / load-test outputs that are regenerated (keep final results committed)
+evaluation/results/tmp/
