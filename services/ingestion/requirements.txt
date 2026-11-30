@@ -1,0 +1,8 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+pymupdf==1.25.1
+tiktoken==0.8.0
+qdrant-client==1.12.2
+httpx==0.28.1
+prometheus-client==0.21.1

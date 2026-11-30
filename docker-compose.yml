@@ -1,0 +1,91 @@
+# Insurance Policy RAG system
+#
+# Start everything:      docker compose up --build -d
+# Scale a service:       docker compose up -d --scale embedding=4
+#
+# Person A services: qdrant-node1..3, embedding, ingestion
+# Person B services: query, gateway, prometheus, grafana, loki (to be added below)
+
+x-qdrant-common: &qdrant-common
+  image: qdrant/qdrant:v1.12.5
+  restart: unless-stopped
+  environment:
+    QDRANT__CLUSTER__ENABLED: "true"   # run Qdrant as a distributed cluster
+
+services:
+  # ---------------------------------------------------------------------------
+  # Qdrant vector database - 3-node cluster.
+  # Collections use 3 shards x 2 replicas, so if one node dies every shard
+  # still has a copy on another node.
+  # ---------------------------------------------------------------------------
+  qdrant-node1:
+    <<: *qdrant-common
+    command: ./qdrant --uri http://qdrant-node1:6335
+    ports:
+      - "6333:6333"          # REST API + dashboard at http://localhost:6333/dashboard
+    volumes:
+      - qdrant_data_1:/qdrant/storage   # persistent storage survives restarts
+
+  qdrant-node2:
+    <<: *qdrant-common
+    command: ./qdrant --bootstrap http://qdrant-node1:6335 --uri http://qdrant-node2:6335
+    depends_on: [qdrant-node1]
+    volumes:
+      - qdrant_data_2:/qdrant/storage
+
+  qdrant-node3:
+    <<: *qdrant-common
+    command: ./qdrant --bootstrap http://qdrant-node1:6335 --uri http://qdrant-node3:6335
+    depends_on: [qdrant-node1]
+    volumes:
+      - qdrant_data_3:/qdrant/storage
+
+  # ---------------------------------------------------------------------------
+  # Embedding service - stateless, so it can be scaled to many replicas.
+  # Other services reach it at http://embedding:8000 (Docker spreads the
+  # requests across the replicas).
+  # ---------------------------------------------------------------------------
+  embedding:
+    build:
+      context: .
+      dockerfile: services/embedding/Dockerfile
+    restart: unless-stopped
+    environment:
+      SERVICE_NAME: embedding
+      EMBEDDING_MODEL: ${EMBEDDING_MODEL:-jinaai/jina-embeddings-v2-small-en}
+    deploy:
+      replicas: 2
+      resources:
+        limits: { cpus: "1.5", memory: 1500M }
+
+  # ---------------------------------------------------------------------------
+  # Ingestion service - the offline pipeline (PDF -> chunks -> Qdrant).
+  # ---------------------------------------------------------------------------
+  ingestion:
+    build:
+      context: .
+      dockerfile: services/ingestion/Dockerfile
+    restart: unless-stopped
+    ports:
+      - "8001:8001"          # API docs at http://localhost:8001/docs
+    environment:
+      SERVICE_NAME: ingestion
+      QDRANT_URL: http://qdrant-node1:6333
+      EMBEDDING_URL: http://embedding:8000
+      QDRANT_COLLECTION: ${QDRANT_COLLECTION:-insurance_policies}
+      CHUNK_SIZE: ${CHUNK_SIZE:-512}
+      CHUNK_OVERLAP: ${CHUNK_OVERLAP:-0.10}
+      DATA_DIR: /data/raw
+    volumes:
+      - ./data/raw:/data/raw:ro    # the policy PDFs (read-only)
+    depends_on:
+      - qdrant-node1
+      - embedding
+    deploy:
+      resources:
+        limits: { cpus: "2", memory: 2G }
+
+volumes:
+  qdrant_data_1:
+  qdrant_data_2:
+  qdrant_data_3:
