@@ -17,3 +17,4 @@ qdrant_storage/
 
 # Evaluation / load-test outputs that are regenerated (keep final results committed)
 evaluation/results/tmp/
+MLOps_RAGOps_Assignment-03.pdf
