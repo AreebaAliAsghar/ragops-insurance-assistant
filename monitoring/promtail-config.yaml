@@ -1,0 +1,30 @@
+# Promtail reads every container's stdout from the Docker socket and
+# ships it to Loki. Our services already print structured JSON log lines
+# (see ragcommon.observability.log_event), so no parsing happens here --
+# Grafana can parse them at query time with LogQL's `| json`.
+
+server:
+  http_listen_port: 9080
+  grpc_listen_port: 0
+
+positions:
+  filename: /tmp/positions.yaml
+
+clients:
+  - url: http://loki:3100/loki/api/v1/push
+
+scrape_configs:
+  - job_name: docker_containers
+    docker_sd_configs:
+      - host: unix:///var/run/docker.sock
+        refresh_interval: 5s
+    relabel_configs:
+      # Group by Compose service name (e.g. "query"), not the per-replica
+      # container name (e.g. "ragops-query-1", "ragops-query-2"), so a
+      # Grafana query for service="query" covers every replica.
+      - source_labels: [__meta_docker_container_label_com_docker_compose_service]
+        target_label: service
+      # Keep the individual container name too, for drilling into one replica.
+      - source_labels: [__meta_docker_container_name]
+        regex: '/(.*)'
+        target_label: container

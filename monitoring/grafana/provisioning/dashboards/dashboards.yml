@@ -1,0 +1,14 @@
+# Tells Grafana to auto-load any dashboard JSON file placed in this same
+# folder on startup -- that's where we'll drop the dashboard JSON next.
+apiVersion: 1
+
+providers:
+  - name: default
+    orgId: 1
+    folder: ""
+    type: file
+    disableDeletion: false
+    updateIntervalSeconds: 30
+    allowUiUpdates: true
+    options:
+      path: /etc/grafana/provisioning/dashboards

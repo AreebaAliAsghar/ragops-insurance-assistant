@@ -3,3 +3,4 @@ uvicorn[standard]==0.34.0
 fastembed==0.5.1
 prometheus-client==0.21.1
 pydantic==2.10.4
+psutil==6.1.1
