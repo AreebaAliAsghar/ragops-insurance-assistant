@@ -4,7 +4,8 @@
 # Scale a service:       docker compose up -d --scale embedding=4
 #
 # Person A services: qdrant-node1..3, embedding, ingestion
-# Person B services: query, gateway, prometheus, grafana, loki (to be added below)
+# Person B services: query, gateway, prometheus, grafana, loki
+#   (prometheus/grafana/loki still to be added)
 
 x-qdrant-common: &qdrant-common
   image: qdrant/qdrant:v1.12.5
@@ -85,7 +86,115 @@ services:
       resources:
         limits: { cpus: "2", memory: 2G }
 
+  # ---------------------------------------------------------------------------
+  # Query service - the online pipeline (question -> embed -> retrieve -> LLM).
+  # Stateless, so it can be scaled: docker compose up -d --scale query=4
+  # No "ports:" here -- Compose can't map the same host port to several
+  # replicas. Reach it through the gateway instead.
+  # ---------------------------------------------------------------------------
+  query:
+    build:
+      context: .
+      dockerfile: services/query/Dockerfile
+    restart: unless-stopped
+    environment:
+      SERVICE_NAME: query
+      QDRANT_URL: http://qdrant-node1:6333
+      QDRANT_COLLECTION: ${QDRANT_COLLECTION:-insurance_policies}
+      EMBEDDING_URL: http://embedding:8000
+      GROQ_API_KEY: ${GROQ_API_KEY}
+      GROQ_MODEL: ${GROQ_MODEL:-openai/gpt-oss-20b}
+      QUERY_TOP_K: ${QUERY_TOP_K:-5}
+      QUERY_MAX_CONCURRENT: ${QUERY_MAX_CONCURRENT:-10}
+      LLM_MODE: ${LLM_MODE:-real}
+      STUB_LLM_LATENCY_SECONDS: ${STUB_LLM_LATENCY_SECONDS:-1.0}
+    depends_on:
+      - qdrant-node1
+      - embedding
+    deploy:
+      resources:
+        limits: { cpus: "1", memory: 1G }
+
+  # ---------------------------------------------------------------------------
+  # API gateway - single entry point, load-balances /query across query
+  # replicas. This is the only port clients and the load tester should call.
+  # ---------------------------------------------------------------------------
+  gateway:
+    build:
+      context: .
+      dockerfile: services/gateway/Dockerfile
+    restart: unless-stopped
+    ports:
+      - "8080:80"          # POST http://localhost:8080/query
+    depends_on:
+      - query
+
+  # ---------------------------------------------------------------------------
+  # Prometheus - scrapes /metrics from every service, including every
+  # replica of a scaled one (see monitoring/prometheus.yml for how).
+  # ---------------------------------------------------------------------------
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    restart: unless-stopped
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./monitoring/alert_rules.yml:/etc/prometheus/alert_rules.yml:ro
+      - prometheus_data:/prometheus
+    ports:
+      - "9090:9090"          # UI at http://localhost:9090
+
+  # ---------------------------------------------------------------------------
+  # Loki - stores centralized logs (single-process mode, filesystem storage).
+  # ---------------------------------------------------------------------------
+  loki:
+    image: grafana/loki:3.2.1
+    restart: unless-stopped
+    command: -config.file=/etc/loki/loki-config.yaml
+    volumes:
+      - ./monitoring/loki-config.yaml:/etc/loki/loki-config.yaml:ro
+      - loki_data:/loki
+    ports:
+      - "3100:3100"
+
+  # ---------------------------------------------------------------------------
+  # Promtail - reads every container's logs from the Docker socket and
+  # ships them to Loki, labelled by Compose service name.
+  # ---------------------------------------------------------------------------
+  promtail:
+    image: grafana/promtail:3.2.1
+    restart: unless-stopped
+    command: -config.file=/etc/promtail/promtail-config.yaml
+    volumes:
+      - ./monitoring/promtail-config.yaml:/etc/promtail/promtail-config.yaml:ro
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    depends_on:
+      - loki
+
+  # ---------------------------------------------------------------------------
+  # Grafana - dashboards over Prometheus (metrics) and Loki (logs). Data
+  # sources and dashboards are provisioned automatically from files in
+  # monitoring/grafana/provisioning/, so nothing needs to be set up by hand
+  # in the UI.
+  # ---------------------------------------------------------------------------
+  grafana:
+    image: grafana/grafana:11.3.1
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-admin}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - grafana_data:/var/lib/grafana
+    ports:
+      - "3000:3000"          # UI at http://localhost:3000 (login: admin / $GRAFANA_ADMIN_PASSWORD)
+    depends_on:
+      - prometheus
+      - loki
+
 volumes:
   qdrant_data_1:
   qdrant_data_2:
   qdrant_data_3:
+  prometheus_data:
+  loki_data:
+  grafana_data:

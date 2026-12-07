@@ -6,3 +6,4 @@ tiktoken==0.8.0
 qdrant-client==1.12.2
 httpx==0.28.1
 prometheus-client==0.21.1
+psutil==6.1.1

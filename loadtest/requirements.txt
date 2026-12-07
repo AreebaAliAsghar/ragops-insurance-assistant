@@ -1,0 +1,2 @@
+locust==2.32.4
+matplotlib==3.9.3
