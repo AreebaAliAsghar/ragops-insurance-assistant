@@ -1,0 +1,153 @@
+{
+  "phase": "during",
+  "time_utc": "2026-12-08T10:35:33+00:00",
+  "collection": "insurance_policies",
+  "top_k": 5,
+  "results": [
+    {
+      "question": "What risks are covered under the motor insurance policy?",
+      "nodes": {
+        "qdrant-node1": {
+          "chunk_ids": [
+            "83bbda85-2522-542c-9c89-9b8f9fa4f59a",
+            "cca98481-0f7f-5b68-aa8a-e7e7e1d15a00",
+            "8aa939b8-ceb5-5ed2-9fc9-1e981a15f6f2",
+            "ed399d2c-4de8-5e85-b303-280c603827f2",
+            "6ff55040-4da6-5e91-b9c7-26d9f9395f27"
+          ],
+          "error": null
+        },
+        "qdrant-node2": {
+          "chunk_ids": null,
+          "error": "ConnectError: [Errno -5] No address associated with hostname"
+        },
+        "qdrant-node3": {
+          "chunk_ids": [
+            "83bbda85-2522-542c-9c89-9b8f9fa4f59a",
+            "cca98481-0f7f-5b68-aa8a-e7e7e1d15a00",
+            "8aa939b8-ceb5-5ed2-9fc9-1e981a15f6f2",
+            "ed399d2c-4de8-5e85-b303-280c603827f2",
+            "6ff55040-4da6-5e91-b9c7-26d9f9395f27"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "question": "Does international travel insurance cover medical emergencies?",
+      "nodes": {
+        "qdrant-node1": {
+          "chunk_ids": [
+            "798521f2-c4c2-50fe-abf3-0cd5a7341fdd",
+            "14ffa408-834c-539e-9528-4df0ceda3fd4",
+            "4bd034e9-b148-54ff-954e-261b1bbfc95c",
+            "bc3079d0-2391-5fd4-90ec-9e815fdbbb2e",
+            "d5fb0b3f-d325-59e2-9fba-9501c415267e"
+          ],
+          "error": null
+        },
+        "qdrant-node2": {
+          "chunk_ids": null,
+          "error": "ConnectError: [Errno -5] No address associated with hostname"
+        },
+        "qdrant-node3": {
+          "chunk_ids": [
+            "798521f2-c4c2-50fe-abf3-0cd5a7341fdd",
+            "14ffa408-834c-539e-9528-4df0ceda3fd4",
+            "4bd034e9-b148-54ff-954e-261b1bbfc95c",
+            "bc3079d0-2391-5fd4-90ec-9e815fdbbb2e",
+            "d5fb0b3f-d325-59e2-9fba-9501c415267e"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "question": "Does motor insurance cover damage caused by flooding?",
+      "nodes": {
+        "qdrant-node1": {
+          "chunk_ids": [
+            "034fbb7f-e58a-5a40-ae94-a07a72ec8c7c",
+            "ed399d2c-4de8-5e85-b303-280c603827f2",
+            "6ff55040-4da6-5e91-b9c7-26d9f9395f27",
+            "aec8f689-9375-5c64-81f5-c89c253fbee6",
+            "d30ecafd-dd1f-5b8b-a8c3-9adf93f6e65b"
+          ],
+          "error": null
+        },
+        "qdrant-node2": {
+          "chunk_ids": null,
+          "error": "ConnectError: [Errno -5] No address associated with hostname"
+        },
+        "qdrant-node3": {
+          "chunk_ids": [
+            "034fbb7f-e58a-5a40-ae94-a07a72ec8c7c",
+            "ed399d2c-4de8-5e85-b303-280c603827f2",
+            "6ff55040-4da6-5e91-b9c7-26d9f9395f27",
+            "aec8f689-9375-5c64-81f5-c89c253fbee6",
+            "d30ecafd-dd1f-5b8b-a8c3-9adf93f6e65b"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "question": "What is the maximum duration of a covered trip under the domestic air travel policy?",
+      "nodes": {
+        "qdrant-node1": {
+          "chunk_ids": [
+            "14ffa408-834c-539e-9528-4df0ceda3fd4",
+            "873aace5-4a34-5e5d-a35c-d015434f95ca",
+            "bc3079d0-2391-5fd4-90ec-9e815fdbbb2e",
+            "8dc4e4ca-ba05-50f5-a570-a92b12b6f3aa",
+            "f5c75573-cccd-50a4-8963-05fefa5d4b6a"
+          ],
+          "error": null
+        },
+        "qdrant-node2": {
+          "chunk_ids": null,
+          "error": "ConnectError: [Errno -2] Name or service not known"
+        },
+        "qdrant-node3": {
+          "chunk_ids": [
+            "14ffa408-834c-539e-9528-4df0ceda3fd4",
+            "873aace5-4a34-5e5d-a35c-d015434f95ca",
+            "bc3079d0-2391-5fd4-90ec-9e815fdbbb2e",
+            "8dc4e4ca-ba05-50f5-a570-a92b12b6f3aa",
+            "f5c75573-cccd-50a4-8963-05fefa5d4b6a"
+          ],
+          "error": null
+        }
+      }
+    },
+    {
+      "question": "What is the maximum insured age under the domestic air travel policy?",
+      "nodes": {
+        "qdrant-node1": {
+          "chunk_ids": [
+            "14ffa408-834c-539e-9528-4df0ceda3fd4",
+            "f5c75573-cccd-50a4-8963-05fefa5d4b6a",
+            "bc3079d0-2391-5fd4-90ec-9e815fdbbb2e",
+            "873aace5-4a34-5e5d-a35c-d015434f95ca",
+            "8dc4e4ca-ba05-50f5-a570-a92b12b6f3aa"
+          ],
+          "error": null
+        },
+        "qdrant-node2": {
+          "chunk_ids": null,
+          "error": "ConnectError: [Errno -2] Name or service not known"
+        },
+        "qdrant-node3": {
+          "chunk_ids": [
+            "14ffa408-834c-539e-9528-4df0ceda3fd4",
+            "f5c75573-cccd-50a4-8963-05fefa5d4b6a",
+            "bc3079d0-2391-5fd4-90ec-9e815fdbbb2e",
+            "873aace5-4a34-5e5d-a35c-d015434f95ca",
+            "8dc4e4ca-ba05-50f5-a570-a92b12b6f3aa"
+          ],
+          "error": null
+        }
+      }
+    }
+  ]
+}
