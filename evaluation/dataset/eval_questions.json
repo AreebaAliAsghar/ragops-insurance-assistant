@@ -15,7 +15,7 @@
     "question": "Does international travel insurance cover medical emergencies?",
     "expected_behavior": "answer",
     "reference_answer": "Yes. If the insured falls ill or is injured outside Pakistan, the policy pays the usual, customary, necessary and reasonable costs of hospitalization, surgery, medical fees and prescribed pharmaceutical products, subject to the limit and deductible of the selected schedule. COVID-19 treatment in hospital is included within the medical sum insured, limited to US$ 2,500 unless extra premium is paid. Emergency dental care (pain, infection, tooth removal), emergency medical evacuation and transport/repatriation are also covered.",
-    "sources": [{"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [2, 12]}],
+    "sources": [{"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [2, 3, 12]}],
     "from_assignment_brief": true,
     "verified": false
   },
@@ -45,7 +45,7 @@
     "question": "What is the maximum insured age under the domestic air travel policy?",
     "expected_behavior": "answer",
     "reference_answer": "The maximum insured age under the domestic air travel policy is 65 years.",
-    "sources": [{"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [2, 9]}],
+    "sources": [{"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [3, 10]}],
     "from_assignment_brief": false,
     "verified": false
   },
@@ -65,7 +65,7 @@
     "question": "How much does the motor policy pay for medical expenses after an accident?",
     "expected_behavior": "answer",
     "reference_answer": "Under Section III, the company pays reasonable medical expenses not exceeding Rs. 700 per accident for bodily injury to the insured or any occupant of the motor car resulting directly from an accident to the car.",
-    "sources": [{"doc_name": "Motor-Insurance-Policy-Wording.pdf", "pages": [2]}],
+    "sources": [{"doc_name": "Motor-Insurance-Policy-Wording.pdf", "pages": [1]}],
     "from_assignment_brief": false,
     "verified": false
   },
@@ -75,7 +75,7 @@
     "question": "What is the compensation limit for a forcibly snatched CNIC or driving licence under the domestic air travel policy?",
     "expected_behavior": "answer",
     "reference_answer": "The company compensates the loss of a CNIC and/or driving licence forcibly snatched during the trip up to a maximum of PKR 1,000.",
-    "sources": [{"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [8]}],
+    "sources": [{"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [9]}],
     "from_assignment_brief": false,
     "verified": false
   },
@@ -85,7 +85,7 @@
     "question": "What is the maximum amount paid for loss of passport while travelling abroad?",
     "expected_behavior": "answer",
     "reference_answer": "The international travel policy pays the expenses of obtaining a new passport or equivalent consular document up to a maximum of USD 300.",
-    "sources": [{"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [5]}],
+    "sources": [{"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [6]}],
     "from_assignment_brief": false,
     "verified": false
   },
@@ -95,7 +95,7 @@
     "question": "What deductible applies to earthquake losses under the home insurance policy?",
     "expected_behavior": "answer",
     "reference_answer": "Each and every loss caused by earthquake (other than loss or damage by fire caused by earthquake) is subject to a deductible of Rs. 15,000. This excess clause does not apply to goods or materials stored or lying in the open.",
-    "sources": [{"doc_name": "Home-Insurance-Policy-Wording.pdf", "pages": [12]}],
+    "sources": [{"doc_name": "Home-Insurance-Policy-Wording.pdf", "pages": [13]}],
     "from_assignment_brief": false,
     "verified": false
   },
@@ -145,7 +145,7 @@
     "question": "How long must a domestic flight be delayed before the flight delay cover applies?",
     "expected_behavior": "answer",
     "reference_answer": "The domestic air travel policy compensates reasonable additional expenses if the trip is cancelled or delayed by the common carrier for 2 hours from the scheduled time, until travel becomes possible. Expenses must be supported by receipts and are limited to the sum covered in the policy schedule.",
-    "sources": [{"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [6]}],
+    "sources": [{"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [7]}],
     "from_assignment_brief": false,
     "verified": false
   },
@@ -166,7 +166,7 @@
     "question": "Does home insurance cover theft? What conditions apply?",
     "expected_behavior": "answer",
     "reference_answer": "Theft is covered only through the Burglary and House Breaking Endorsement. It covers property in the insured premises lost by theft following actual forcible and violent entry into the premises, or by a person (other than an employee) feloniously concealed there, plus damage to the property or premises caused by such theft or attempt. The company pays the market value at the time of loss (excluding profit) or the cost of repair, with damage to the premises limited to 5% of the total sum insured. It does not cover theft by the insured's family, staff, domestic servants or anyone lawfully on the premises; losses linked to natural catastrophes, war, riot or strike; money, securities, medals, coins and curiosities unless specifically scheduled; losses while the premises are unoccupied for more than 30 consecutive days without the company's written consent; or yards, gardens and outbuildings unless specifically included.",
-    "sources": [{"doc_name": "Home-Insurance-Policy-Wording.pdf", "pages": [11, 12]}],
+    "sources": [{"doc_name": "Home-Insurance-Policy-Wording.pdf", "pages": [12]}],
     "from_assignment_brief": true,
     "verified": false
   },
@@ -226,7 +226,7 @@
     "question": "Is my car covered if a friend is driving it?",
     "expected_behavior": "answer",
     "reference_answer": "Yes, if the friend is driving on the insured's order or with the insured's permission and holds a licence to drive the car (or has held one and is not disqualified from holding it). For third-party liability, such a driver is indemnified only if not entitled to indemnity under another policy and if they observe the policy's terms and conditions. Cover does not apply if the car is used outside the Limitations as to Use (e.g. hire, racing, motor trade), or if the driver is under the influence of intoxicating liquor or drugs.",
-    "sources": [{"doc_name": "Motor-Insurance-Policy-Wording.pdf", "pages": [1, 2]}],
+    "sources": [{"doc_name": "Motor-Insurance-Policy-Wording.pdf", "pages": [1, 2, 3]}],
     "from_assignment_brief": false,
     "verified": false
   },
@@ -258,8 +258,8 @@
     "expected_behavior": "answer",
     "reference_answer": "Domestic air travel insurance covers trips within Pakistan outside the city of residence, for up to 7 days, with a maximum insured age of 65. Its benefits are accident-focused: accidental death and permanent disablement, emergency accidental medical hospitalization (not illness), flight cancellation or delay of 2 hours, total loss of checked-in baggage (secondary to the airline), snatched CNIC/driving licence (up to PKR 1,000) and snatched laptop. International travel insurance covers trips outside Pakistan for up to 62 or 92 days, with a maximum insured age of 85. It covers medical expenses for both illness and injury including COVID-19 (up to US$ 2,500), emergency dental care, medical evacuation and repatriation, delayed departure of 8 hours (USD 500), trip cancellation (USD 500), lost passport (USD 300), baggage loss, family visits and 24-hour personal accident cover, and it excludes a list of countries such as France, Spain, Brazil and Israel.",
     "sources": [
-      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [1, 2, 5, 6, 7, 8]},
-      {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [1, 2, 4, 5, 21]}
+      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [1, 2, 3, 5, 6, 7, 8, 9, 10]},
+      {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [1, 2, 3, 4, 5, 6, 12, 21]}
     ],
     "from_assignment_brief": true,
     "verified": false
@@ -271,7 +271,7 @@
     "expected_behavior": "answer",
     "reference_answer": "Across the policies, claims can be rejected when: the proposal contains untrue statements, misrepresentation or non-disclosure (the domestic travel policy becomes null and void; the motor policy treats the truth of the proposal as a condition precedent); the claim is fraudulent or supported by false statements (all benefits forfeited); policy terms and conditions are not complied with; notice is late (personal accident requires notice within 14 days); after a rejection no court action or arbitration is started within twelve months (domestic travel and personal accident treat the claim as abandoned); the motor car was used outside the Limitations as to Use, driven by an unauthorised or unlicensed driver, or driven under the influence of alcohol or drugs; the baggage claim was denied by the airline for not being filed in time; or, in international travel, expenses were not approved by the company in advance. Any loss falling under an exclusion (war, terrorism, pre-existing conditions, etc.) is also rejected.",
     "sources": [
-      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [7, 9, 10]},
+      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [7, 9, 10, 11]},
       {"doc_name": "Motor-Insurance-Policy-Wording.pdf", "pages": [2]},
       {"doc_name": "Personal-Accident-Insurance-Policy-Wording.pdf", "pages": [2]},
       {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [18]}
@@ -286,7 +286,7 @@
     "expected_behavior": "answer",
     "reference_answer": "The domestic air travel policy has a maximum insured age of 65 years. The international travel policy allows a maximum insured age of 85 years, but COVID-19 coverage is limited to age 65. Under the personal accident policy's Free Voyage benefit, parents travelling abroad are covered only if they are within the maximum age of 60.",
     "sources": [
-      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [2]},
+      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [3, 10]},
       {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [1, 19]},
       {"doc_name": "Personal-Accident-Insurance-Policy-Wording.pdf", "pages": [1]}
     ],
@@ -300,7 +300,7 @@
     "expected_behavior": "answer",
     "reference_answer": "The domestic policy covers only total loss of checked-in baggage caused by the airline, acting as a secondary insurer to the carrier; it pays market value up to the scheduled sum, requires a Property Irregularity Report and a carrier letter showing compensation received, excludes partial loss and damage, and requires proof of ownership for items above PKR 10,000. The international policy supplements the carrier's compensation up to the scheduled limit, requires a list of contents with estimated prices and purchase dates plus the carrier's settlement, treats baggage as lost after at least 21 days, and requires loss to be reported to police or authorities within 24 hours. Both exclude money, jewellery, debit/credit cards and documents.",
     "sources": [
-      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [7, 8]},
+      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [7, 8, 14]},
       {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [3, 4]}
     ],
     "from_assignment_brief": false,
@@ -315,7 +315,7 @@
     "sources": [
       {"doc_name": "Motor-Insurance-Policy-Wording.pdf", "pages": [1]},
       {"doc_name": "Home-Insurance-Policy-Wording.pdf", "pages": [13, 14]},
-      {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [10, 19]}
+      {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [11, 17, 19]}
     ],
     "from_assignment_brief": false,
     "verified": false
@@ -344,8 +344,8 @@
     "sources": [
       {"doc_name": "Motor-Insurance-Policy-Wording.pdf", "pages": [2]},
       {"doc_name": "Personal-Accident-Insurance-Policy-Wording.pdf", "pages": [1]},
-      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [11]},
-      {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [10, 17]}
+      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [12]},
+      {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [11, 17]}
     ],
     "from_assignment_brief": false,
     "verified": false
@@ -359,7 +359,7 @@
     "sources": [
       {"doc_name": "Home-Insurance-Policy-Wording.pdf", "pages": [2, 4, 7]},
       {"doc_name": "Motor-Insurance-Policy-Wording.pdf", "pages": [2]},
-      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [11, 12]},
+      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [10, 12]},
       {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [19]}
     ],
     "from_assignment_brief": false,
@@ -372,7 +372,7 @@
     "expected_behavior": "answer",
     "reference_answer": "All policies use arbitration when liability is admitted but the amount is disputed. The domestic travel policy refers the dispute to a sole arbitrator, or to a panel of three arbitrators if the parties cannot agree within 30 days, under Pakistan's arbitration law with the seat in Karachi. The motor policy uses a single arbitrator, or two arbitrators (one appointed by each party within one calendar month) plus an umpire if they disagree. The personal accident policy similarly uses one arbitrator, or two arbitrators and an umpire. In each case the arbitration award is a condition precedent to any right of action against the company.",
     "sources": [
-      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [10]},
+      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [11]},
       {"doc_name": "Motor-Insurance-Policy-Wording.pdf", "pages": [2]},
       {"doc_name": "Personal-Accident-Insurance-Policy-Wording.pdf", "pages": [2]}
     ],
@@ -386,8 +386,8 @@
     "expected_behavior": "answer",
     "reference_answer": "The domestic travel policy excludes winter sports, skydiving/parachuting, hang gliding, bungee jumping, scuba diving, mountain climbing with ropes or guides, racing, caving, hunting, equestrian activities, white-water rafting, yachting beyond 2 miles of the coast and professional or contact sports. The international travel policy excludes motor or motorcycle racing, big game hunting, diving with artificial lungs, horse riding, climbing, pot-holing, boxing, wrestling, martial arts, parachuting, hot-air ballooning, free falling, gliding, skiing (unless agreed) and organised competitions. The personal accident policy excludes polo, steeplechasing, professional football, mountaineering requiring ropes or guides, winter sports and racing of any kind.",
     "sources": [
-      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [12]},
-      {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [11, 17, 19]},
+      {"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [13]},
+      {"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [12, 18, 20]},
       {"doc_name": "Personal-Accident-Insurance-Policy-Wording.pdf", "pages": [2]}
     ],
     "from_assignment_brief": false,
@@ -430,7 +430,7 @@
     "question": "Which items are excluded from baggage loss cover under the domestic air travel policy?",
     "expected_behavior": "answer",
     "reference_answer": "Excluded are money, jewellery, debit and credit cards and documents; valuables, securities and tickets; animals, birds and fish; automobile equipment and motors; household furniture; eyeglasses and contact lenses; artificial teeth and dental bridges; hearing aids; prosthetic limbs; and musical instruments. Partial loss, damage to the baggage, items over PKR 10,000 without proof of ownership, losses from customs confiscation or detention, and claims the airline denied for late filing are also excluded, as are wear and tear, vermin, radioactive contamination, mysterious disappearance and breakage of fragile items.",
-    "sources": [{"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [7, 8]}],
+    "sources": [{"doc_name": "Domestic-Air-Travel-Policy-Wording.pdf", "pages": [7, 8, 9]}],
     "from_assignment_brief": false,
     "verified": false
   },
@@ -440,7 +440,7 @@
     "question": "What limitations apply to COVID-19 coverage under the international travel policy?",
     "expected_behavior": "answer",
     "reference_answer": "COVID-19 medical cover is included within the medical sum insured (not in addition to it) and is limited to US$ 2,500 unless an additional premium is paid for higher limits. The age limit for COVID-19 cover is 65 years. There is no cover if the insured was infected in Pakistan, and claims are considered only with a negative test taken within 96 hours before travel from Pakistan. Follow-up treatment is covered only if a follow-up test is positive and prescribed by a recognised hospital's doctor. Claims are settled on a pay-and-claim basis and reimbursed in PKR to a bank account in Pakistan.",
-    "sources": [{"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [2, 19, 21]}],
+    "sources": [{"doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf", "pages": [2, 3, 19, 21]}],
     "from_assignment_brief": false,
     "verified": false
   },
