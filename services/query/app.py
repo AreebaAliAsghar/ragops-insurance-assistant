@@ -16,7 +16,7 @@ from fastapi import FastAPI, HTTPException
 from prometheus_client import Counter, Gauge, Histogram
 from pydantic import BaseModel
 
-from abstain import ABSTAIN_MESSAGE, llm_declined, no_relevant_context
+from abstain import ABSTAIN_MESSAGE, llm_declined, no_relevant_context, visible_sources
 from embed_client import EmbeddingServiceDown, embed_question, embedding_service_is_up
 from llm_client import LLMServiceDown, generate_answer
 from prompt import build_prompt
@@ -54,6 +54,8 @@ class QueryRequest(BaseModel):
     question: str
     top_k: int = DEFAULT_TOP_K
     collection: str | None = None
+    # Evaluation only: also return the retrieved chunks when the answer abstains.
+    include_retrieved: bool = False
 
 
 class QueryResponse(BaseModel):
@@ -145,7 +147,7 @@ def query(request: QueryRequest):
             request_id=request_id,
             answer=answer,
             abstained=abstained,
-            sources=[] if abstained else sources,
+            sources=visible_sources(sources, abstained, request.include_retrieved),
             latency_ms=latency_ms,
             usage=usage,
         )
