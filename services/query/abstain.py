@@ -31,5 +31,19 @@ def no_relevant_context(sources):
     return not sources or sources[0]["score"] < MIN_RELEVANCE_SCORE
 
 
+def visible_sources(sources, abstained, include_retrieved=False):
+    """
+    Which chunks go back in the response.
+
+    Normal users: when the answer abstains, no sources are shown, so a refusal
+    never looks supported by citations it did not use.
+    Evaluation (include_retrieved=True): the retrieved chunks are returned even
+    on an abstention, so Ragas can score context precision and recall for it.
+    """
+    if abstained and not include_retrieved:
+        return []
+    return sources
+
+
 def llm_declined(answer_text):
     return NO_ANSWER_SENTINEL in answer_text
