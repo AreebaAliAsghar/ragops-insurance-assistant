@@ -18,6 +18,7 @@ Only the rows you confirm with --mark are changed to "verified": true.
 """
 import argparse
 import json
+import re
 from pathlib import Path
 
 import pymupdf
@@ -33,8 +34,17 @@ def load_rows():
     return json.loads(DATASET.read_text(encoding="utf-8"))
 
 
-def save_rows(rows):
-    DATASET.write_text(json.dumps(rows, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+def set_verified_flag(row_id):
+    """Change only the "verified" value of one row, leaving the rest of the file byte-for-byte unchanged."""
+    text = DATASET.read_bytes().decode("utf-8")
+    start = text.index(f'"id": "{row_id}"')
+    next_row = re.search(r'\n  \{\n    "id": "', text[start:])
+    end = start + next_row.start() if next_row else len(text)
+    block = text[start:end]
+    if block.count('"verified": false') != 1:
+        raise SystemExit(f"{row_id}: expected exactly one '\"verified\": false' line; file not changed")
+    block = block.replace('"verified": false', '"verified": true')
+    DATASET.write_bytes((text[:start] + block + text[end:]).encode("utf-8"))
 
 
 def show_list(rows):
@@ -81,10 +91,7 @@ def mark_verified(rows, row_id):
     if answer.strip() != "YES":
         print("Not marked. Nothing changed.")
         return
-    for row in rows:
-        if row["id"] == row_id:
-            row["verified"] = True
-    save_rows(rows)
+    set_verified_flag(row_id)
     print(f"{row_id} marked verified and saved.")
 
 
