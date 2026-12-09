@@ -17,8 +17,10 @@ import httpx
 from ragcommon.observability import current_request_id, log_event
 
 EMBEDDING_URL = os.getenv("EMBEDDING_URL", "http://embedding:8000")
-MAX_ATTEMPTS = 3
-TIMEOUT_SECONDS = 30
+MAX_ATTEMPTS = 4
+# Short timeouts so a dead embedding replica fails fast and the retry reaches a healthy one.
+# Worst case: 4 x 5 s + 1 s + 2 s + 4 s of waiting = 27 s, which fits inside the gateway 30 s read timeout.
+TIMEOUT_SECONDS = httpx.Timeout(5.0, connect=1.5)
 
 
 class EmbeddingServiceDown(Exception):
