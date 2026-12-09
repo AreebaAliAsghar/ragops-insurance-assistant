@@ -1,0 +1,705 @@
+[
+  {
+    "id": "S01",
+    "category": "simple_factual",
+    "question": "What risks are covered under the motor insurance policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.9,
+      "answer_relevancy": 0.8281303080249872,
+      "context_precision": 0.0,
+      "context_recall": 0.6666666666666666,
+      "answer_correctness": 0.8934159834613707
+    },
+    "latency_ms": {
+      "embedding": 185.6,
+      "retrieval": 26.4,
+      "llm": 1663.3,
+      "total": 1875.6
+    }
+  },
+  {
+    "id": "S02",
+    "category": "simple_factual",
+    "question": "Does international travel insurance cover medical emergencies?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.5,
+      "answer_relevancy": 0.7996459628359339,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.5981951379071638
+    },
+    "latency_ms": {
+      "embedding": 84.6,
+      "retrieval": 59.9,
+      "llm": 1218.5,
+      "total": 1363.1
+    }
+  },
+  {
+    "id": "S03",
+    "category": "simple_factual",
+    "question": "Does motor insurance cover damage caused by flooding?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9161723380939729,
+      "context_precision": 0.3333333333,
+      "context_recall": 1.0,
+      "answer_correctness": 0.8151639783870535
+    },
+    "latency_ms": {
+      "embedding": 44.6,
+      "retrieval": 28.2,
+      "llm": 968.5,
+      "total": 1041.4
+    }
+  },
+  {
+    "id": "S04",
+    "category": "simple_factual",
+    "question": "What is the maximum duration of a covered trip under the domestic air travel policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 0.699999999965,
+      "context_recall": 1.0,
+      "answer_correctness": 0.9764838098732689
+    },
+    "latency_ms": {
+      "embedding": 41.2,
+      "retrieval": 34.5,
+      "llm": 1004.1,
+      "total": 1079.8
+    }
+  },
+  {
+    "id": "S05",
+    "category": "simple_factual",
+    "question": "What is the maximum insured age under the domestic air travel policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.6325644407243045,
+      "context_precision": 0.49999999995,
+      "context_recall": 1.0,
+      "answer_correctness": 0.9117419258410608
+    },
+    "latency_ms": {
+      "embedding": 31.9,
+      "retrieval": 34.1,
+      "llm": 1172.1,
+      "total": 1238.3
+    }
+  },
+  {
+    "id": "S06",
+    "category": "simple_factual",
+    "question": "What is the maximum insured age for international travel insurance?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.665881492336358,
+      "context_precision": 0.0,
+      "context_recall": 0.5,
+      "answer_correctness": 0.650328135507788
+    },
+    "latency_ms": {
+      "embedding": 47.5,
+      "retrieval": 21.2,
+      "llm": 727.1,
+      "total": 796.1
+    }
+  },
+  {
+    "id": "S07",
+    "category": "simple_factual",
+    "question": "How much does the motor policy pay for medical expenses after an accident?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9700503582539204,
+      "context_precision": 0.249999999975,
+      "context_recall": 1.0,
+      "answer_correctness": 0.5150607640422145
+    },
+    "latency_ms": {
+      "embedding": 38.3,
+      "retrieval": 29.3,
+      "llm": 968.5,
+      "total": 1036.3
+    }
+  },
+  {
+    "id": "S08",
+    "category": "simple_factual",
+    "question": "What is the compensation limit for a forcibly snatched CNIC or driving licence under the domestic air travel policy?",
+    "abstained": true,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.13836836700294003
+    },
+    "latency_ms": {
+      "embedding": 56.8,
+      "retrieval": 20.7,
+      "llm": 1053.4,
+      "total": 1131.0
+    }
+  },
+  {
+    "id": "S09",
+    "category": "simple_factual",
+    "question": "What is the maximum amount paid for loss of passport while travelling abroad?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5600976332507382,
+      "context_precision": 0.8333333332916666,
+      "context_recall": 1.0,
+      "answer_correctness": 0.9082410418299991
+    },
+    "latency_ms": {
+      "embedding": 32.9,
+      "retrieval": 19.8,
+      "llm": 1152.4,
+      "total": 1205.2
+    }
+  },
+  {
+    "id": "S10",
+    "category": "simple_factual",
+    "question": "What deductible applies to earthquake losses under the home insurance policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.9508198627220542,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.5933993440015918
+    },
+    "latency_ms": {
+      "embedding": 33.0,
+      "retrieval": 20.1,
+      "llm": 1324.7,
+      "total": 1377.9
+    }
+  },
+  {
+    "id": "S12",
+    "category": "simple_factual",
+    "question": "Within how many days must an accident be reported under the personal accident policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8148574983499807,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.708221212194452
+    },
+    "latency_ms": {
+      "embedding": 113.7,
+      "retrieval": 25.4,
+      "llm": 678.4,
+      "total": 817.6
+    }
+  },
+  {
+    "id": "S13",
+    "category": "simple_factual",
+    "question": "What depreciation rate applies to replacement parts for a car older than 60 months?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9898153704537075,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.5154650686517762
+    },
+    "latency_ms": {
+      "embedding": 43.2,
+      "retrieval": 18.0,
+      "llm": 1228.3,
+      "total": 1289.6
+    }
+  },
+  {
+    "id": "S14",
+    "category": "simple_factual",
+    "question": "After how long is checked-in baggage considered permanently lost under the international travel policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.5610115403553374,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.6551701609441941
+    },
+    "latency_ms": {
+      "embedding": 66.4,
+      "retrieval": 31.5,
+      "llm": 1197.2,
+      "total": 1295.3
+    }
+  },
+  {
+    "id": "S15",
+    "category": "simple_factual",
+    "question": "How long must a domestic flight be delayed before the flight delay cover applies?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8714459169395697,
+      "context_precision": 0.0,
+      "context_recall": 0.5,
+      "answer_correctness": 0.18192513322793288
+    },
+    "latency_ms": {
+      "embedding": 76.5,
+      "retrieval": 30.3,
+      "llm": 1572.2,
+      "total": 1679.1
+    }
+  },
+  {
+    "id": "C01",
+    "category": "complex_conditional",
+    "question": "What documents are required to submit a motor insurance claim?",
+    "abstained": true,
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.9999999999,
+      "context_recall": 0.5,
+      "answer_correctness": 0.15657611476507105
+    },
+    "latency_ms": {
+      "embedding": 35.3,
+      "retrieval": 12.7,
+      "llm": 1167.6,
+      "total": 1215.7
+    }
+  },
+  {
+    "id": "C02",
+    "category": "complex_conditional",
+    "question": "Does home insurance cover theft? What conditions apply?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.8333333333333334,
+      "answer_relevancy": 0.8977768853027627,
+      "context_precision": 0.0,
+      "context_recall": 0.75,
+      "answer_correctness": 0.9632778785583909
+    },
+    "latency_ms": {
+      "embedding": 32.1,
+      "retrieval": 20.8,
+      "llm": 1440.3,
+      "total": 1493.4
+    }
+  },
+  {
+    "id": "C03",
+    "category": "complex_conditional",
+    "question": "Can I get my car repaired without the insurance company's approval?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.7586724186535466,
+      "context_precision": 0.3333333333,
+      "context_recall": 1.0,
+      "answer_correctness": 0.7024869942785361
+    },
+    "latency_ms": {
+      "embedding": 37.4,
+      "retrieval": 23.0,
+      "llm": 1349.4,
+      "total": 1409.9
+    }
+  },
+  {
+    "id": "C04",
+    "category": "complex_conditional",
+    "question": "Is damage to car tyres and battery covered by the motor policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.7878847028426227,
+      "context_precision": 0.3333333333,
+      "context_recall": 1.0,
+      "answer_correctness": 0.9869727283642333
+    },
+    "latency_ms": {
+      "embedding": 37.1,
+      "retrieval": 33.9,
+      "llm": 994.3,
+      "total": 1065.5
+    }
+  },
+  {
+    "id": "C05",
+    "category": "complex_conditional",
+    "question": "When does the international travel policy pay for a delayed departure, and how much?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.8333333333333334,
+      "answer_relevancy": 0.8617858161131444,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.8305956694965118
+    },
+    "latency_ms": {
+      "embedding": 38.8,
+      "retrieval": 22.1,
+      "llm": 1708.4,
+      "total": 1769.5
+    }
+  },
+  {
+    "id": "C06",
+    "category": "complex_conditional",
+    "question": "Under what circumstances is trip cancellation covered under international travel insurance?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8470769732086526,
+      "context_precision": 0.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.8106433239489219
+    },
+    "latency_ms": {
+      "embedding": 35.5,
+      "retrieval": 29.8,
+      "llm": 3461.8,
+      "total": 3527.3
+    }
+  },
+  {
+    "id": "C07",
+    "category": "complex_conditional",
+    "question": "If I am hospitalized abroad, will the policy pay for a family member to come and stay with me?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9138185964741335,
+      "context_precision": 0.249999999975,
+      "context_recall": 1.0,
+      "answer_correctness": 0.6201182801849733
+    },
+    "latency_ms": {
+      "embedding": 35.5,
+      "retrieval": 16.1,
+      "llm": 13156.8,
+      "total": 13208.5
+    }
+  },
+  {
+    "id": "C08",
+    "category": "complex_conditional",
+    "question": "Is my car covered if a friend is driving it?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9264107310593213,
+      "context_precision": 0.9999999999,
+      "context_recall": 0.6666666666666666,
+      "answer_correctness": 0.6593586850443773
+    },
+    "latency_ms": {
+      "embedding": 31.9,
+      "retrieval": 21.3,
+      "llm": 1135.2,
+      "total": 1188.5
+    }
+  },
+  {
+    "id": "C09",
+    "category": "complex_conditional",
+    "question": "Are my parents covered under my personal accident policy when they travel abroad?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.5,
+      "answer_relevancy": 0.9557150565032954,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.20140311892694607
+    },
+    "latency_ms": {
+      "embedding": 43.6,
+      "retrieval": 26.0,
+      "llm": 8659.0,
+      "total": 8728.8
+    }
+  },
+  {
+    "id": "C10",
+    "category": "complex_conditional",
+    "question": "What happens to a motor claim if the car's insured value is lower than its market value?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8147209128405358,
+      "context_precision": 0.49999999995,
+      "context_recall": 1.0,
+      "answer_correctness": 0.6274378738112361
+    },
+    "latency_ms": {
+      "embedding": 35.9,
+      "retrieval": 24.2,
+      "llm": 1262.7,
+      "total": 1322.9
+    }
+  },
+  {
+    "id": "X01",
+    "category": "cross_document",
+    "question": "What is the difference between domestic and international travel insurance coverage?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.7857142857142857,
+      "answer_relevancy": 0.8606296035997506,
+      "context_precision": 0.0,
+      "context_recall": 0.8333333333333334,
+      "answer_correctness": 0.624525134668272
+    },
+    "latency_ms": {
+      "embedding": 33.4,
+      "retrieval": 22.1,
+      "llm": 1164.1,
+      "total": 1219.8
+    }
+  },
+  {
+    "id": "X02",
+    "category": "cross_document",
+    "question": "Under what circumstances can an insurance claim be rejected?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9247682004071939,
+      "context_precision": 0.0,
+      "context_recall": 0.4444444444444444,
+      "answer_correctness": 0.4466711601785459
+    },
+    "latency_ms": {
+      "embedding": 23.7,
+      "retrieval": 24.6,
+      "llm": 6534.2,
+      "total": 6582.7
+    }
+  },
+  {
+    "id": "X03",
+    "category": "cross_document",
+    "question": "Compare the maximum age limits across the travel and personal accident policies.",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.6666666666666666,
+      "answer_relevancy": 0.9390832385256861,
+      "context_precision": 0.0,
+      "context_recall": 0.3333333333333333,
+      "answer_correctness": 0.5858442379709583
+    },
+    "latency_ms": {
+      "embedding": 38.4,
+      "retrieval": 22.7,
+      "llm": 10851.4,
+      "total": 10912.6
+    }
+  },
+  {
+    "id": "X05",
+    "category": "cross_document",
+    "question": "Which UBL policies cover flood damage?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.7869672844526304,
+      "context_precision": 0.0,
+      "context_recall": 0.3333333333333333,
+      "answer_correctness": 0.6365872295972581
+    },
+    "latency_ms": {
+      "embedding": 33.6,
+      "retrieval": 21.0,
+      "llm": 2537.2,
+      "total": 2592.0
+    }
+  },
+  {
+    "id": "X06",
+    "category": "cross_document",
+    "question": "How can the insurance company cancel a policy, and what refund is given?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8476171958048165,
+      "context_precision": 0.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.6233877674072061
+    },
+    "latency_ms": {
+      "embedding": 29.8,
+      "retrieval": 15.2,
+      "llm": 1501.5,
+      "total": 1546.7
+    }
+  },
+  {
+    "id": "X07",
+    "category": "cross_document",
+    "question": "Are accidents that happen under the influence of alcohol or drugs covered by any policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9142686069672812,
+      "context_precision": 0.0,
+      "context_recall": 0.25,
+      "answer_correctness": 0.21059303162488044
+    },
+    "latency_ms": {
+      "embedding": 28.3,
+      "retrieval": 18.1,
+      "llm": 8067.6,
+      "total": 8114.1
+    }
+  },
+  {
+    "id": "X08",
+    "category": "cross_document",
+    "question": "Is damage caused by terrorism covered by any of the policies?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8961877083424566,
+      "context_precision": 0.0,
+      "context_recall": 0.5,
+      "answer_correctness": 0.37035760374022386
+    },
+    "latency_ms": {
+      "embedding": 37.9,
+      "retrieval": 42.9,
+      "llm": 1213.9,
+      "total": 1294.9
+    }
+  },
+  {
+    "id": "X09",
+    "category": "cross_document",
+    "question": "How are disputes about the claim amount resolved in the different policies?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.8165948992829141,
+      "context_precision": 0.0,
+      "context_recall": 0.8,
+      "answer_correctness": 0.7872004782964761
+    },
+    "latency_ms": {
+      "embedding": 247.4,
+      "retrieval": 17.5,
+      "llm": 2857.1,
+      "total": 3122.2
+    }
+  },
+  {
+    "id": "X10",
+    "category": "cross_document",
+    "question": "Which dangerous sports or activities are excluded across the travel and personal accident policies?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.9,
+      "answer_relevancy": 0.8516434841235961,
+      "context_precision": 0.0,
+      "context_recall": 0.3333333333333333,
+      "answer_correctness": 0.8707769017657774
+    },
+    "latency_ms": {
+      "embedding": 43.9,
+      "retrieval": 68.4,
+      "llm": 13628.6,
+      "total": 13741.1
+    }
+  },
+  {
+    "id": "E01",
+    "category": "exclusions_limitations",
+    "question": "What are the major exclusions under the home insurance policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": NaN,
+      "answer_relevancy": 0.9192165718115307,
+      "context_precision": 0.0,
+      "context_recall": 0.6666666666666666,
+      "answer_correctness": 0.9404648466895262
+    },
+    "latency_ms": {
+      "embedding": 43.0,
+      "retrieval": 23.6,
+      "llm": 9448.2,
+      "total": 9514.8
+    }
+  },
+  {
+    "id": "E02",
+    "category": "exclusions_limitations",
+    "question": "What is not covered under the emergency accidental medical benefit of the domestic air travel policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": NaN,
+      "answer_relevancy": 0.8746519231303281,
+      "context_precision": 0.0,
+      "context_recall": 0.5,
+      "answer_correctness": 0.9583468698273394
+    },
+    "latency_ms": {
+      "embedding": 36.5,
+      "retrieval": 14.2,
+      "llm": 8655.6,
+      "total": 8706.4
+    }
+  },
+  {
+    "id": "E03",
+    "category": "exclusions_limitations",
+    "question": "What are the general exceptions of the motor insurance policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.9230769230769231,
+      "answer_relevancy": 0.7673503075625127,
+      "context_precision": 0.0,
+      "context_recall": 0.375,
+      "answer_correctness": 0.49651834442001785
+    },
+    "latency_ms": {
+      "embedding": 43.6,
+      "retrieval": 47.5,
+      "llm": 4467.7,
+      "total": 4559.1
+    }
+  },
+  {
+    "id": "E04",
+    "category": "exclusions_limitations",
+    "question": "Which items are excluded from baggage loss cover under the domestic air travel policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8762738618908438,
+      "context_precision": 0.0,
+      "context_recall": 1.0,
+      "answer_correctness": 0.688928135555559
+    },
+    "latency_ms": {
+      "embedding": 31.6,
+      "retrieval": 21.6,
+      "llm": 9675.4,
+      "total": 9728.8
+    }
+  }
+]

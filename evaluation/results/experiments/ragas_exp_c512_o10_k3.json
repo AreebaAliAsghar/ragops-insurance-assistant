@@ -1,0 +1,97 @@
+[
+  {
+    "id": "S01",
+    "category": "simple_factual",
+    "question": "What risks are covered under the motor insurance policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.95,
+      "answer_relevancy": 0.8387521783645077,
+      "context_precision": 0.0,
+      "context_recall": 0.3333333333333333,
+      "answer_correctness": 0.5412401072151586
+    },
+    "latency_ms": {
+      "embedding": 59.2,
+      "retrieval": 35.1,
+      "llm": 2105.5,
+      "total": 2200.1
+    }
+  },
+  {
+    "id": "S07",
+    "category": "simple_factual",
+    "question": "How much does the motor policy pay for medical expenses after an accident?",
+    "abstained": true,
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.0,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.13320495162535498
+    },
+    "latency_ms": {
+      "embedding": 48.2,
+      "retrieval": 21.0,
+      "llm": 4810.8,
+      "total": 4880.2
+    }
+  },
+  {
+    "id": "S04",
+    "category": "simple_factual",
+    "question": "What is the maximum duration of a covered trip under the domestic air travel policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.8608232498051223,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.954747169741209
+    },
+    "latency_ms": {
+      "embedding": 352.3,
+      "retrieval": 52.7,
+      "llm": 826.7,
+      "total": 1231.8
+    }
+  },
+  {
+    "id": "S10",
+    "category": "simple_factual",
+    "question": "What deductible applies to earthquake losses under the home insurance policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.9508198627220542,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.5956023882399492
+    },
+    "latency_ms": {
+      "embedding": 1063.4,
+      "retrieval": 30.1,
+      "llm": 758.1,
+      "total": 1851.7
+    }
+  },
+  {
+    "id": "C01",
+    "category": "complex_conditional",
+    "question": "What must the insured do after a motor accident?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.5,
+      "answer_relevancy": 0.9274566195251,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.199547526558113
+    },
+    "latency_ms": {
+      "embedding": 71.7,
+      "retrieval": 29.7,
+      "llm": 1623.7,
+      "total": 1725.3
+    }
+  }
+]

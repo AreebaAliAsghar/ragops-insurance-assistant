@@ -58,6 +58,19 @@ class LLMServiceDown(Exception):
     """Raised when the LLM API still fails after all retries."""
 
 
+# Two waits of at most 10 s keep the whole request under the gateway's 30 s read timeout.
+MAX_RATE_LIMIT_WAIT_SECONDS = 10
+
+
+def _retry_after_seconds(error):
+    """Seconds Groq asks us to wait after a 429, capped at MAX_RATE_LIMIT_WAIT_SECONDS."""
+    try:
+        value = float(error.response.headers.get("retry-after", 5))
+    except (AttributeError, TypeError, ValueError):
+        value = 5.0
+    return min(max(value, 1.0), MAX_RATE_LIMIT_WAIT_SECONDS)
+
+
 def generate_answer(prompt):
     """
     Call the LLM with the prompt. Returns (answer_text, usage) where usage
@@ -74,6 +87,7 @@ def generate_answer(prompt):
         }
 
     wait_seconds = 1
+    rate_limit_wait = None
 
     for attempt in range(1, MAX_ATTEMPTS + 1):
         try:
@@ -99,6 +113,10 @@ def generate_answer(prompt):
             if error.status_code < 500 and error.status_code != 429:
                 # 4xx (other than rate-limit) = our request is wrong; retrying won't help.
                 raise LLMServiceDown(f"LLM API rejected request: {problem}") from error
+            if error.status_code == 429:
+                # Groq's limit is per minute, so a 1-2 s backoff just hits it again.
+                # Wait as long as Groq asks (retry-after), capped so a request never hangs.
+                rate_limit_wait = _retry_after_seconds(error)
         except groq.APIConnectionError as error:
             problem = type(error).__name__
         except Exception as error:
@@ -106,7 +124,11 @@ def generate_answer(prompt):
 
         log_event("llm_retry", level="WARNING", attempt=attempt, problem=problem)
         if attempt < MAX_ATTEMPTS:
-            time.sleep(wait_seconds)
-            wait_seconds = wait_seconds * 2
+            if rate_limit_wait is not None:
+                time.sleep(rate_limit_wait)
+                rate_limit_wait = None
+            else:
+                time.sleep(wait_seconds)
+                wait_seconds = wait_seconds * 2
 
     raise LLMServiceDown(f"LLM API failed {MAX_ATTEMPTS} times")
