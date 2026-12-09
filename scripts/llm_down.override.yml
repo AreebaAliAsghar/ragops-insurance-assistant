@@ -1,0 +1,7 @@
+# Compose override used only by scripts/fault_tests_serving.py (section 9, LLM API unavailable).
+# It points the query service at an address nothing listens on, so every LLM call fails.
+#   docker compose -f docker-compose.yml -f scripts/llm_down.override.yml up -d --force-recreate query
+services:
+  query:
+    environment:
+      GROQ_BASE_URL: "http://127.0.0.1:9/openai/v1"

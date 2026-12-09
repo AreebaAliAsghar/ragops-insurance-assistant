@@ -1,0 +1,5 @@
+[PASS] invalid document is rejected or logged as failed: HTTP 422, body: {"detail":{"doc_name":"not_a_real_policy.pdf","doc_id":"b8e792c3565be69c","collection":"insurance_policies","parser_version":"v2","status":"failed","reason":"not_pdf","error":"file is not a PDF"}}
+[PASS] service still healthy after invalid upload: health HTTP 200
+[PASS] duplicate document skipped: Domestic-Air-Travel-Policy-Wording.pdf -> status 'duplicate'
+
+2/2 ingestion fault tests passed
