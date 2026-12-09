@@ -1,0 +1,222 @@
+{
+  "ingestion": {
+    "done": true,
+    "started": "23:05:44",
+    "status": 200,
+    "body": {
+      "collection": "policies_c512_o15",
+      "results": [
+        {
+          "doc_name": "Domestic-Air-Travel-Policy-Wording.pdf",
+          "doc_id": "2fa32289018407df",
+          "collection": "policies_c512_o15",
+          "parser_version": "v2",
+          "status": "indexed",
+          "chunks": 20,
+          "old_chunks_removed": 0,
+          "seconds": 27.23
+        },
+        {
+          "doc_name": "Home-Insurance-Policy-Wording.pdf",
+          "doc_id": "8d2c124ccc599459",
+          "collection": "policies_c512_o15",
+          "parser_version": "v2",
+          "status": "indexed",
+          "chunks": 17,
+          "old_chunks_removed": 0,
+          "seconds": 72.38
+        },
+        {
+          "doc_name": "Motor-Insurance-Policy-Wording.pdf",
+          "doc_id": "e6ee27d46170ec70",
+          "collection": "policies_c512_o15",
+          "parser_version": "v2",
+          "status": "indexed",
+          "chunks": 9,
+          "old_chunks_removed": 0,
+          "seconds": 39.02
+        },
+        {
+          "doc_name": "Personal-Accident-Insurance-Policy-Wording.pdf",
+          "doc_id": "9c3a26ea2128057b",
+          "collection": "policies_c512_o15",
+          "parser_version": "v2",
+          "status": "indexed",
+          "chunks": 5,
+          "old_chunks_removed": 0,
+          "seconds": 22.49
+        },
+        {
+          "doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf",
+          "doc_id": "374a1fc9dfd7c5df",
+          "collection": "policies_c512_o15",
+          "parser_version": "v2",
+          "status": "indexed",
+          "chunks": 26,
+          "old_chunks_removed": 0,
+          "seconds": 28.79
+        }
+      ]
+    },
+    "seconds": 190.3,
+    "finished": "23:08:54"
+  },
+  "queries": [
+    {
+      "time_utc": "23:04:26",
+      "phase": "before",
+      "id": "S01",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 1039.5,
+      "embedding_ms": 70.5,
+      "retrieval_ms": 36.0,
+      "client_s": 1.05
+    },
+    {
+      "time_utc": "23:04:52",
+      "phase": "before",
+      "id": "S02",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 1253.7,
+      "embedding_ms": 244.3,
+      "retrieval_ms": 38.9,
+      "client_s": 1.28
+    },
+    {
+      "time_utc": "23:05:18",
+      "phase": "before",
+      "id": "S03",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 898.4,
+      "embedding_ms": 24.8,
+      "retrieval_ms": 27.3,
+      "client_s": 0.92
+    },
+    {
+      "time_utc": "23:05:47",
+      "phase": "during",
+      "id": "S04",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 1011.6,
+      "embedding_ms": 28.7,
+      "retrieval_ms": 25.8,
+      "client_s": 1.04
+    },
+    {
+      "time_utc": "23:06:13",
+      "phase": "during",
+      "id": "S05",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 915.4,
+      "embedding_ms": 35.7,
+      "retrieval_ms": 26.7,
+      "client_s": 0.93
+    },
+    {
+      "time_utc": "23:06:39",
+      "phase": "during",
+      "id": "S06",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 898.7,
+      "embedding_ms": 25.2,
+      "retrieval_ms": 14.4,
+      "client_s": 0.91
+    },
+    {
+      "time_utc": "23:07:05",
+      "phase": "during",
+      "id": "S07",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 851.8,
+      "embedding_ms": 110.4,
+      "retrieval_ms": 27.2,
+      "client_s": 0.87
+    },
+    {
+      "time_utc": "23:07:31",
+      "phase": "during",
+      "id": "S08",
+      "status": 200,
+      "abstained": true,
+      "sources": 0,
+      "server_ms": 827.5,
+      "embedding_ms": 21.4,
+      "retrieval_ms": 11.5,
+      "client_s": 0.84
+    },
+    {
+      "time_utc": "23:07:57",
+      "phase": "during",
+      "id": "S09",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 1458.7,
+      "embedding_ms": 321.2,
+      "retrieval_ms": 27.6,
+      "client_s": 1.48
+    },
+    {
+      "time_utc": "23:08:23",
+      "phase": "during",
+      "id": "S10",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 1113.1,
+      "embedding_ms": 145.8,
+      "retrieval_ms": 19.7,
+      "client_s": 1.13
+    },
+    {
+      "time_utc": "23:08:49",
+      "phase": "during",
+      "id": "S11",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 1240.9,
+      "embedding_ms": 285.3,
+      "retrieval_ms": 37.0,
+      "client_s": 1.27
+    },
+    {
+      "time_utc": "23:09:19",
+      "phase": "after",
+      "id": "S12",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 1314.8,
+      "embedding_ms": 82.8,
+      "retrieval_ms": 20.6,
+      "client_s": 1.33
+    },
+    {
+      "time_utc": "23:09:46",
+      "phase": "after",
+      "id": "S13",
+      "status": 200,
+      "abstained": false,
+      "sources": 5,
+      "server_ms": 1385.5,
+      "embedding_ms": 37.8,
+      "retrieval_ms": 35.0,
+      "client_s": 1.41
+    }
+  ]
+}

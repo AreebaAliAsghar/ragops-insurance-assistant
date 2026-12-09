@@ -1,0 +1,31 @@
+Section 5.1: online availability during ingestion
+Run: 2026-12-09 23:09 UTC
+Ingestion: all PDFs in data/raw into scratch collection policies_c512_o15 (512 tokens, 15% overlap), 23:05:44 to 23:08:54 UTC, 190.3 s, HTTP 200
+  Domestic-Air-Travel-Policy-Wording.pdf: indexed, 20 chunks, 27.23 s
+  Home-Insurance-Policy-Wording.pdf: indexed, 17 chunks, 72.38 s
+  Motor-Insurance-Policy-Wording.pdf: indexed, 9 chunks, 39.02 s
+  Personal-Accident-Insurance-Policy-Wording.pdf: indexed, 5 chunks, 22.49 s
+  Policy-Wording-ScheduleEx.-Countries.pdf: indexed, 26 chunks, 28.79 s
+Queries: production collection insurance_policies through the gateway, one every 25 s
+
+phase   queries HTTP 200  median s  max s  median embed+retrieve ms
+before        3        3      1.05   1.28                       106
+during        8        8      0.99   1.48                       100
+after         2        2      1.37   1.41                        88
+
+Every query:
+  23:04:26 before S01  HTTP 200  1.05 s  abstained=False  sources=5
+  23:04:52 before S02  HTTP 200  1.28 s  abstained=False  sources=5
+  23:05:18 before S03  HTTP 200  0.92 s  abstained=False  sources=5
+  23:05:47 during S04  HTTP 200  1.04 s  abstained=False  sources=5
+  23:06:13 during S05  HTTP 200  0.93 s  abstained=False  sources=5
+  23:06:39 during S06  HTTP 200  0.91 s  abstained=False  sources=5
+  23:07:05 during S07  HTTP 200  0.87 s  abstained=False  sources=5
+  23:07:31 during S08  HTTP 200  0.84 s  abstained=True  sources=0
+  23:07:57 during S09  HTTP 200  1.48 s  abstained=False  sources=5
+  23:08:23 during S10  HTTP 200  1.13 s  abstained=False  sources=5
+  23:08:49 during S11  HTTP 200  1.27 s  abstained=False  sources=5
+  23:09:19 after  S12  HTTP 200  1.33 s  abstained=False  sources=5
+  23:09:46 after  S13  HTTP 200  1.41 s  abstained=False  sources=5
+
+RESULT: 8 of 8 queries during ingestion succeeded (PASS)
