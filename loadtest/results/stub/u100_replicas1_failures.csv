@@ -1,2 +1,2 @@
 Method,Name,Error,Occurrences
-POST,/query,HTTPError('503 Server Error: Service Unavailable for url: /query'),1
+POST,/query,HTTPError('429 Client Error: Too Many Requests for url: /query'),987
