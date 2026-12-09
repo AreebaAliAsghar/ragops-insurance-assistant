@@ -1,0 +1,10 @@
+# Python packages for the evaluation and test scripts (run on the host, not in Docker).
+#   python -m venv .venv
+#   .venv\Scripts\pip install -r evaluation/requirements.txt     (Windows)
+#   .venv/bin/pip install -r evaluation/requirements.txt         (Linux / macOS)
+ragas==0.4.4
+google-genai==3.8.0
+jsonref==1.1.0
+openai==3.66.0
+pymupdf==2.2
+requests==2.34.2

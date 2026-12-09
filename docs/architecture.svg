@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="790" viewBox="0 0 1280 790">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#37474f"/></marker></defs>
+<rect x="0" y="0" width="1280" height="790" fill="#ffffff"/>
+<text x="640" y="40" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#212121" text-anchor="middle" font-weight="bold">Insurance Policy RAG System: architecture</text>
+<rect x="30" y="70" width="360" height="430" rx="14" ry="14" fill="#fafafa" stroke="#b0bec5" stroke-width="1.6"/>
+<text x="50" y="98" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#263238" text-anchor="start" font-weight="bold">Offline pipeline (ingestion)</text>
+<rect x="420" y="70" width="440" height="430" rx="14" ry="14" fill="#fafafa" stroke="#b0bec5" stroke-width="1.6"/>
+<text x="440" y="98" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#263238" text-anchor="start" font-weight="bold">Online pipeline (query processing)</text>
+<rect x="890" y="70" width="360" height="430" rx="14" ry="14" fill="#fafafa" stroke="#b0bec5" stroke-width="1.6"/>
+<text x="910" y="98" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#263238" text-anchor="start" font-weight="bold">Monitoring and logging</text>
+<rect x="60" y="120" width="300" height="70" rx="10" ry="10" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.6"/>
+<text x="210.0" y="146" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Policy PDFs</text>
+<text x="210.0" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">5 UBL policy wordings in data/raw</text>
+<rect x="60" y="240" width="300" height="110" rx="10" ry="10" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.6"/>
+<text x="210.0" y="266" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Ingestion service  :8001</text>
+<text x="210.0" y="288" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Parse text layer or OCR scanned pages</text>
+<text x="210.0" y="307" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Token chunking with overlap</text>
+<text x="210.0" y="326" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Duplicate check, failure logging</text>
+<rect x="60" y="390" width="300" height="80" rx="10" ry="10" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.6"/>
+<text x="210.0" y="416" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Incremental indexing</text>
+<text x="210.0" y="438" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">New or changed files only; old versions</text>
+<text x="210.0" y="457" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">removed; online pipeline keeps serving</text>
+<rect x="450" y="120" width="380" height="60" rx="10" ry="10" fill="#e8f5e9" stroke="#43a047" stroke-width="1.6"/>
+<text x="640.0" y="146" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Clients</text>
+<text x="640.0" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Users, Locust load tests, evaluation scripts</text>
+<rect x="450" y="205" width="380" height="62" rx="10" ry="10" fill="#e8f5e9" stroke="#43a047" stroke-width="1.6"/>
+<text x="640.0" y="231" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">API gateway (Nginx)  :8080</text>
+<text x="640.0" y="253" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Single entry point, load balances replicas</text>
+<rect x="450" y="295" width="380" height="98" rx="10" ry="10" fill="#e8f5e9" stroke="#43a047" stroke-width="1.6"/>
+<text x="640.0" y="321" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Query service  (N replicas)</text>
+<text x="640.0" y="343" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Embed question, retrieve top k, build prompt</text>
+<text x="640.0" y="362" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Answer with citations or abstain</text>
+<text x="640.0" y="381" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Timeouts, bounded retries, 429 when busy</text>
+<rect x="640" y="420" width="190" height="62" rx="10" ry="10" fill="#fce4ec" stroke="#d81b60" stroke-width="1.6"/>
+<text x="735.0" y="446" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Groq LLM API</text>
+<text x="735.0" y="468" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">external, gpt oss 20b</text>
+<rect x="920" y="120" width="300" height="70" rx="10" ry="10" fill="#ede7f6" stroke="#5e35b1" stroke-width="1.6"/>
+<text x="1070.0" y="146" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Prometheus  :9090</text>
+<text x="1070.0" y="168" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Scrapes /metrics, 3 alert rules</text>
+<rect x="920" y="220" width="300" height="70" rx="10" ry="10" fill="#ede7f6" stroke="#5e35b1" stroke-width="1.6"/>
+<text x="1070.0" y="246" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Promtail and Loki  :3100</text>
+<text x="1070.0" y="268" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Centralized JSON logs with request IDs</text>
+<rect x="920" y="320" width="300" height="70" rx="10" ry="10" fill="#ede7f6" stroke="#5e35b1" stroke-width="1.6"/>
+<text x="1070.0" y="346" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Grafana  :3000</text>
+<text x="1070.0" y="368" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Dashboards over metrics and logs</text>
+<rect x="120" y="560" width="380" height="86" rx="10" ry="10" fill="#fff3e0" stroke="#fb8c00" stroke-width="1.6"/>
+<text x="310.0" y="586" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Embedding service  (2 replicas)</text>
+<text x="310.0" y="608" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Open source Jina embeddings v2 small, 512 dims</text>
+<text x="310.0" y="627" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Same model for indexing and for questions</text>
+<rect x="560" y="560" width="400" height="86" rx="10" ry="10" fill="#fff3e0" stroke="#fb8c00" stroke-width="1.6"/>
+<text x="760.0" y="586" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Qdrant vector database  (3 node cluster)</text>
+<text x="760.0" y="608" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">3 shards with 2 replicas each, persistent volumes</text>
+<text x="760.0" y="627" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Vectors plus document, page and section metadata</text>
+<rect x="990" y="545" width="260" height="118" rx="10" ry="10" fill="#eceff1" stroke="#546e7a" stroke-width="1.6"/>
+<text x="1120.0" y="571" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#212121" text-anchor="middle" font-weight="bold">Evaluation</text>
+<text x="1120.0" y="593" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">50 verified questions</text>
+<text x="1120.0" y="612" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Ragas with a Gemini judge</text>
+<text x="1120.0" y="631" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Experiments and fault tests</text>
+<text x="1120.0" y="650" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="middle">Calls /query via the gateway</text>
+<path d="M 210 190 L 210 238" stroke="#37474f" stroke-width="1.6" fill="none"/>
+<polygon points="210.0,238.0 205.9,228.9 214.1,228.9" fill="#37474f"/>
+<path d="M 210 350 L 210 388" stroke="#37474f" stroke-width="1.6" fill="none"/>
+<polygon points="210.0,388.0 205.9,378.9 214.1,378.9" fill="#37474f"/>
+<path d="M 170 470 L 250 558" stroke="#37474f" stroke-width="1.6" fill="none"/>
+<polygon points="250.0,558.0 240.8,554.0 246.9,548.5" fill="#37474f"/>
+<text x="110" y="522" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#37474f" text-anchor="start" font-style="italic">embed chunks</text>
+<path d="M 340 470 C 420 520, 520 530, 600 558" stroke="#37474f" stroke-width="1.6" fill="none"/>
+<polygon points="600.0,558.0 590.0,558.8 592.7,551.1" fill="#37474f"/>
+<text x="520" y="522" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#37474f" text-anchor="start" font-style="italic">upsert vectors</text>
+<path d="M 640 180 L 640 203" stroke="#37474f" stroke-width="1.6" fill="none"/>
+<polygon points="640.0,203.0 635.9,193.9 644.1,193.9" fill="#37474f"/>
+<path d="M 640 267 L 640 293" stroke="#37474f" stroke-width="1.6" fill="none"/>
+<polygon points="640.0,293.0 635.9,283.9 644.1,283.9" fill="#37474f"/>
+<path d="M 735 393 L 735 418" stroke="#37474f" stroke-width="1.6" fill="none"/>
+<polygon points="735.0,418.0 730.9,408.9 739.1,408.9" fill="#37474f"/>
+<text x="745" y="410" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#37474f" text-anchor="start" font-style="italic">generate</text>
+<path d="M 500 393 L 420 558" stroke="#37474f" stroke-width="1.6" fill="none"/>
+<polygon points="420.0,558.0 420.3,548.0 427.7,551.6" fill="#37474f"/>
+<text x="415" y="530" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#37474f" text-anchor="end" font-style="italic">embed question</text>
+<path d="M 600 393 L 680 558" stroke="#37474f" stroke-width="1.6" fill="none"/>
+<polygon points="680.0,558.0 672.3,551.6 679.7,548.0" fill="#37474f"/>
+<text x="680" y="520" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#37474f" text-anchor="start" font-style="italic">search</text>
+<path d="M 918 160 L 862 230" stroke="#7e57c2" stroke-width="1.6" fill="none" stroke-dasharray="6 4"/>
+<polygon points="862.0,230.0 864.5,220.3 870.9,225.4" fill="#7e57c2"/>
+<text x="868" y="186" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#37474f" text-anchor="start" font-style="italic">metrics</text>
+<path d="M 862 330 L 918 255" stroke="#7e57c2" stroke-width="1.6" fill="none" stroke-dasharray="6 4"/>
+<polygon points="918.0,255.0 915.8,264.8 909.3,259.9" fill="#7e57c2"/>
+<text x="868" y="302" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#37474f" text-anchor="start" font-style="italic">logs</text>
+<path d="M 1070 190 L 1070 218" stroke="#37474f" stroke-width="1.6" fill="none"/>
+<polygon points="1070.0,218.0 1065.9,208.9 1074.1,208.9" fill="#37474f"/>
+<path d="M 1070 290 L 1070 318" stroke="#37474f" stroke-width="1.6" fill="none"/>
+<polygon points="1070.0,318.0 1065.9,308.9 1074.1,308.9" fill="#37474f"/>
+<rect x="40" y="710" width="22" height="16" rx="3" ry="3" fill="#e3f2fd" stroke="#1e88e5" stroke-width="1.6"/>
+<text x="70" y="723" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="start">Offline pipeline</text>
+<rect x="200" y="710" width="22" height="16" rx="3" ry="3" fill="#e8f5e9" stroke="#43a047" stroke-width="1.6"/>
+<text x="230" y="723" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="start">Online pipeline</text>
+<rect x="360" y="710" width="22" height="16" rx="3" ry="3" fill="#fff3e0" stroke="#fb8c00" stroke-width="1.6"/>
+<text x="390" y="723" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="start">Shared by both pipelines</text>
+<rect x="580" y="710" width="22" height="16" rx="3" ry="3" fill="#fce4ec" stroke="#d81b60" stroke-width="1.6"/>
+<text x="610" y="723" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="start">External API</text>
+<rect x="740" y="710" width="22" height="16" rx="3" ry="3" fill="#ede7f6" stroke="#5e35b1" stroke-width="1.6"/>
+<text x="770" y="723" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="start">Monitoring</text>
+<rect x="890" y="710" width="22" height="16" rx="3" ry="3" fill="#eceff1" stroke="#546e7a" stroke-width="1.6"/>
+<text x="920" y="723" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="start">Evaluation</text>
+<text x="40" y="760" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#37474f" text-anchor="start">Every service runs in its own container under Docker Compose. Stateless services (embedding, query) scale with replicas.</text>
+</svg>
