@@ -51,7 +51,9 @@ def ask_query(url, question, top_k, collection):
         except (urllib.error.URLError, TimeoutError, OSError) as error:
             last_error = f"{type(error).__name__}: {error}"
         if attempt < MAX_ATTEMPTS:
-            time.sleep(5 * attempt)  # back off: 5s, then 10s
+            # Back off 30 s, then 60 s: the Groq free tier allows 8,000 tokens per minute and one
+            # RAG query uses about 3,000-4,000, so a retry must wait for the next minute's window.
+            time.sleep(30 * attempt)
     return None, last_error
 
 

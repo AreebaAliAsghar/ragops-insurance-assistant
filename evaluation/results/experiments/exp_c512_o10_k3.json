@@ -1,0 +1,307 @@
+{
+  "config": {
+    "url": "http://localhost:8080/query",
+    "top_k": 3,
+    "collection": "insurance_policies",
+    "dataset": "evaluation\\dataset\\eval_questions.json",
+    "started_utc": "2026-12-09T21:47:43+00:00"
+  },
+  "summary": {
+    "questions": 5,
+    "errors": 3,
+    "abstention_correct": 1,
+    "abstain_rows": 0,
+    "answer_rows": 2,
+    "answer_rows_abstained": 1,
+    "abstain_rows_answered": 0,
+    "unverified_reference_answers": 0
+  },
+  "records": [
+    {
+      "id": "S01",
+      "category": "simple_factual",
+      "question": "What risks are covered under the motor insurance policy?",
+      "expected_behavior": "answer",
+      "reference_answer": "Under Section I (Loss or Damage) the Private Car Policy covers loss of or damage to the car and its accessories caused by: accidental external means; fire, external explosion, self-ignition, lightning or frost; burglary, house-breaking or theft; malicious act; riot and strike; flood, hail, wind, hurricane, cyclone, tornado or typhoon; earthquake, volcanic eruption or other convulsion of nature; and damage while in transit by air, road, rail, inland waterway, lift or elevator. Section II covers legal liability to third parties for death or bodily injury and for damage to third-party property. Section III pays reasonable medical expenses up to Rs. 700 per accident for the insured or occupants.",
+      "reference_sources": [
+        {
+          "doc_name": "Motor-Insurance-Policy-Wording.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "verified": true,
+      "error": null,
+      "request_id": "24f3b43711364bf3b345a518e49c2727",
+      "answer": "The policy covers:\n\n* Loss or damage to the insured motor car – the company may pay for repairs when the insured authorises them, provided the repair estimate does not exceed Rs. 500 and the insurer is given a detailed estimate and assistance in proving the repair is necessary and reasonable. [2]  \n* Liability to third parties – the insurer will indemnify the insured for death or bodily injury to any person caused by or arising out of the use of the motor car, and for damage to property that does not belong to the insured or is not held in trust or custody of the insured. [2]  \n* Indemnity for drivers – the insurer will indemnify any driver who is driving the motor car on the insured’s order or with his permission, and also indemnify the insured while personally driving a private motor car not belonging to him and not hired under a hire‑purchase agreement, subject to the terms and conditions of the policy. [2]  \n\nThe coverage is subject to the exclusions listed in the policy, such as use for hire, reward, organized racing, and the carriage of goods for trade, and it excludes certain items (e.g., television, radio, tape recorder, record changer, air‑conditioner, and other non‑standard accessories). [1]",
+      "abstained": false,
+      "contexts": [
+        "insuiregd and the truth of the statements in the said proposal shall be conditions precedent to any liability of the Company to make any payment under this Policy.\n\nnames SR SE ARES So SME 2 ns Ae ea ae ee\n\ne\n\n(BL LtINSURERSeeMI F & DB\n\nLIMITATIONS AS TO USE\n\nUse only for social domestic and pleasure purposes and for insured’s business. The Policy does not cover use for hire or reward or for organized racing pace-making reliability trial speed testing the carriage of goods (other than samples) in connection with any trade or business or use for any purpose in connection with the Motor Trade.\n\nDRIVER: ANY OF THE FOLLOWING\n\n(a) THE INSURED MAY ALSO DRIVE A PRIVATE MOTOR CAR NOT BELONGING TO HIM/HER & NOT HIRED TO HIM/HER UNDER A HIRE PURCHASE AGREEMENT. (b) ANY OTHER PERSON WHO IS DRIVING ON THE INSURED'S ORDER WITH HIS/HER PERMISSION.\n\nProvided that the person driving holds a licence to drive the Motor Car or has held and is not disqualified for holding or obtaining sucha licence.\n\nIMPORTANT NOTICE - 1\n\nTHE INSURED IS NOT INDEMNIFIED IF THE VEHICLE IS USED OR DRIVEN OTHERWISE THAN IN ACCORDANCE WITH THIS SCHEDULE ANY PAYMENT MADE BY THE COMPANY BY REASON OF WIDER TERMS APPEARING IN THE CERTIFICATE INORDER TO COMPLY WITH THE MOTOR VEHICLES ACT, 1939, IS RECOVERABLE FROM THE INSURED. SEE THE CLAUSE HEADED “AVOIDANCE OF CERTAIN TERMS\n\nAND RIGHT OF RECOVERY.”\n\nIMPORTANT NOTICE- Il\n\nThe Company shall not be liable for any loss and/or damage in respect of the following unless specifically declared for insurance and an additional premium paid. 1. Television .\n\n2. Radio\n\n3. Tape Recorder\n\n4. Record Changer 5. Air Conditioner . 6. Any other item, which is not supplied as standard accessory by manufacturers.\n\nTRANSFER OF INTEREST .\n\nThis Policy is not transferable to any other person(s) unless the Company's written consent has been obtained. If the Motor Vehicle is disposed off, you must return the Certificate of insurance at once. Failure to do so is a punishable offence under the Motor Vehicles Act, 1939. If the Certificate has been lost, immediate notice must be given to the Company which will advise you what to do.\n\nMARKET VALUE CLAUSE tree\n\nIt is hereby understood and agreed notwithstanding anything to the contrary contained in this policy that",
+        "in respect of any one accident.\n\n4. The insured may authorise the repair of the Motor Car necessitated by damage for which the company may be liable under this policy provided that:- (a) the estimated cost of such repair does not exceed Rs. 500 (b) the company is furnished forthwith with a detailed estimate of the cost and (c) the insured shall give the company every assistance to see that such repair is necessary and the charge reasonable. ;\n\nSECTION II - LIABILITY TO THIRD PARTIES\n\n1. | The Company will indemnify the Insured in the event of accident caused by or arising out of the usé of the Motor Car against all sums incliding claimant's cost and expenses which the Insured shall become legally liable to pay in respect of: (a) death of or bodily injury to any person but except so far as is necessary to meet the requirements of Section 95 of the Motor Vehicles Act, 1939, the Company shall not be liable where such death or injury arises out of and in the course of the employment of such person by the Insured. (b) damage to property other than property belonging to the Insured or held in trust by or in the custody or control of the Insured.”\n\n2. |The Company will pay all costs and expenses incurred with its written consent. \"\n\n3. In terms of and subject to the limitation of the indemnity which is granted by this section to the Insured the Company will indemnify any Driver who is driving the } Motor Car on the insured’s order or with his permission provided that such Driver: ; (a) is not entitled to indemnity under any other Policy. : * (b) shall as though he were the insured observe, fulfil and be subject to the terms exceptions and conditions:of this Policy in so far as they can apply. we x4 4. In terms of and subject to the limitations of the indemnity which is granted by this Section in connection«with the Motor Car the Company will indemnify the Insured whilst personally driving a private Motor Car (but not a Motor Cycle) not belonging to him and not hited tohim under a hire purchase agreement.\n\n5. In the event of the death of any person entitled to indemnity under this policy the Company will in respect of the liability incurred by such person indemnify his personal representatives in the terms of and subject to the limitations of this policy provided that such personal representatives shall as though they were the insured observe, fulfil and be subject to the terms exceptions and",
+        "being taken to prevent further damage or loss and if the Motor Car be driven before the necessary repairs are effected any extension of the damage or any further damage to the Motor Car shall be entirely at the Insured’s own risk. : NE oye cae E+\n\n5. The Company may cancel this Policy by sending seven day's notice by registered letter to the insured at his last known address and in such event will return to the Insured the premium paid less the pro rata portion thereof for the period the Policy has been in force or the Policy may be cancelled at any time by the insured on seven day's notice and (provided no claim has arisen during the then current period of insurance) the insured shall be entitled to a return of premium less premium at the Company's short period rates for the period the Policy has been in force.\n\n6. if at the time any claim arises under this Policy there is any other existing insurance covering the same loss damage or liability the Company shall not be liable to pay or contribute more than its rateable proportion of any loss damage compensation costs or expenses. Provided always that nothing in this condition shall impose on the Company any liability from which but for this conditions it would have been relieved under provision (a) of Section Il-3 of this Policy. - ;\n\n’ 7. If any difference arises as to the amount to be paid under this Policy (Liability being otherwise admitted) such difference shail be referred to the decision of an Arbitrator to be appointed in writing by the parties in difference or if they cannot agree upona single Arbitrator to the decision of two Arbitrators one to be appointed in writing by each of the parties within one calendar.month’ after having been required in writing so to do by either of the parties or in case the Arbitrators do not agree of an of an Umpire appointed in writing by the Arbitrators before entering upon the reference. The Umpire shall sit with the Arbitrators and preside at their meetings and the making of an Award shall be a condition precedent to any right of action against the Company. -\n\n8. The due observance and fulfillment of the terms conditions and endorsements of this Policy in so \"far as they relate to anything to be done or complied with byatbeginsuiregd and the truth of the statements in the said proposal shall be conditions precedent to any liability of the Company to make any payment under this Policy.\n\nnames SR SE ARES So SME 2 ns Ae ea ae ee\n\ne\n\n(BL Lt"
+      ],
+      "retrieved": [
+        {
+          "doc_name": "Motor-Insurance-Policy-Wording.pdf",
+          "page": 2,
+          "section": "CONDITIONS",
+          "score": 0.8592
+        },
+        {
+          "doc_name": "Motor-Insurance-Policy-Wording.pdf",
+          "page": 1,
+          "section": "SECTION 1 - LOSS OR DAMAGE",
+          "score": 0.8438
+        },
+        {
+          "doc_name": "Motor-Insurance-Policy-Wording.pdf",
+          "page": 2,
+          "section": "CONDITIONS",
+          "score": 0.8436
+        }
+      ],
+      "latency_ms": {
+        "embedding": 59.2,
+        "retrieval": 35.1,
+        "llm": 2105.5,
+        "total": 2200.1
+      },
+      "usage": {
+        "input_tokens": 1748,
+        "output_tokens": 907,
+        "cost_usd": 0.000624
+      },
+      "abstain_correct": true
+    },
+    {
+      "id": "S04",
+      "category": "simple_factual",
+      "question": "What is the maximum duration of a covered trip under the domestic air travel policy?",
+      "expected_behavior": "answer",
+      "reference_answer": "A covered trip under the domestic air travel policy must not exceed 7 days (a maximum of 7 consecutive days within Pakistan).",
+      "reference_sources": [
+        {
+          "doc_name": "Domestic-Air-Travel-Policy-Wording.pdf",
+          "pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "verified": true,
+      "error": null,
+      "request_id": "be911a3f97b845178e211831caff5f06",
+      "answer": "The maximum duration of a covered trip is 7 days. [1]",
+      "abstained": false,
+      "contexts": [
+        "Domestic air travel\n\nPolicy Wordings\n\nDefinition:\n\nAccident / Accidental:\n\nmeans a sudden, unforeseen, uncontrollable and unexpected physical event to the Insured caused by external, violent and visible means occurring under the circumstances described in a Hazard applicable.\n\nAccidental death:\n\nmeans loss of life due to an accident as determined by a physician or medical practitioner\n\nForcibly Snatch:\n\nmeans to make a sudden effort to seize something, as with the hand; grab (usually followed by at).\n\nChecked In Baggage:\n\nmeans a piece of baggage which was checked in and in the custody of a Common Carrier and for which a claim check has been issued to You by a Common Carrier.\n\nCommon Carrier:\n\nAny commercial public airline\n\nCover trip:\n\nA covered trip shall mean a trip undertaken by the Insured outside his usual city of residence. The Covered Trip commences when the Insured starts the direct journey from home to the exit point of his usual city of residence and ceases when the Insured first returns home. The maximum duration of anyone Covered Trip must not exceed 7 days\n\nDeductible:\n\nmeans the deductible is the amount paid out of pocket by the policy holder before an insurance provider will pay any expenses.\n\nEffective Date of Coverage:\n\nmeans is the date stated on the policy as the trip departure date\n\nInclement Weather: means any severe weather condition which delays the scheduled arrival or departure of a Common Carrier.\n\nInjury:\n\nA medical problem caused by a sudden and severe external reason beyond the control of the Insured, within the validity period of this policy\n\nInsured Means: The person whose name is in the insurance policy issued within the validity period\n\nInpatient: means treatment for which the insured person has to stay in a Hospital for more than 24 hours for a covered event and/ or declared as an inpatient\n\nGeographical coverage:\n\nPakistan except the city of residence\n\nLaptop:\n\nmeans a wireless portable personal computer with a flat-panel screen comprising the laptop hardware, battery charger and suitable for use while travelling.\n\nOriginal Purchase Price:\n\nmeans the purchase price of Your Product specified on the tax invoice, inclusive of GST but does not include any additional accessories\n\nPremium: mean is the amount of money that an individual or business must pay for an Insurance policy\n\nPeriod of cover:\n\nAs per purchased insurance programme up to a maximum of 7 consecutive days within the Pakistan territory\n\nPolicy: means the Insurance contract, the Policy Schedule, and any attached enrollment forms, endorsements, or riders\n\nPolicy Schedule:\n\nmeans the Policy Schedule attached to and",
+        "practicable, and a Police or Property Irregularity report obtained;\n\n6. Breakage of sports equipment whilst in use or loss of or damage to pedal cycles or hired equipment;\n\n7. Loss of or damage to contact, corneal or micro-corneal lenses.\n\n5) Delayed Departure:\n\nIn the event that transport services on which the Insured has previously booked to travel are delayed by at least 8 hours due strike or industrial action, adverse weather conditions, mechanical breakdown, derangement, or structural defect of the carrier the Insured were scheduled to travel aboard. The Company will indemnify the Insured as follows:\n\nIn respect of the outward journey at commencement of the Covered Trip:\n\n• The cost of the additional expenses (transport and hotel accommodation, as well as maintenance incurred as a result of the delay.\n\n• Such payment will be made on presentation of the relevant original invoices up to USD 500 in the event of delay of more than 8 hours.\n\nCONDITIONS AND LIMITATIONS FOR DELAYED DEPARTURE:\n\n1. The Insured must obtain written confirmation from the carriers or their agents of the actual date and time of departure and the reasons for delay before a claim is considered under this Section of the Policy.\n\n2. Claims under this Section shall be calculated from the actual time of departure of the conveyance on which the Insured was booked to travel, as specified in the booking confirmation.\n\n6) Trip Cancellation:\n\nThe Company shall indemnify the Insured in respect of all irrecoverable deposits, advance payments and other charges paid due to be paid for travel and/ or accommodation up to a maximum of USD 500 the event of the Insured’s covered trip being necessarily cancelled or curtailed due to:\n\ni. the death, accidental bodily injury or illness of the Insured or the death, accidental bodily injury or illness of the Insured’s immediate relative;\n\nii. the death, accidental bodily injury or illness of any person with whom the Insured had arranged to travel, reside or conduct business, or of the immediate relative;\n\niii. the Insured or any person with whom the Insured had arranged to travel, reside or conduct business being:\n\na) quarantined or called for witness or jury service;\n\nb) made redundant provided that such redundancy qualifies for payment under the applicable Usual country of residence legislation;\n\nc) called for emergency duty as a member of the armed forces, the defence of civil administration, the police force or the fire, rescue, public utility or medical services;\n\nd) required",
+        "qualifies for payment under the applicable Usual country of residence legislation;\n\nc) called for emergency duty as a member of the armed forces, the defence of civil administration, the police force or the fire, rescue, public utility or medical services;\n\nd) required to be present at his home or place of business in the Usual country of residence following burglary or major damage;\n\niv. the cancellation of scheduled or chartered transport services (including connecting publicly licensed transportation) caused by accident, strike, industrial action, hi jack, terrorist act, criminal act, bomb scare, riot, civil commotion, fire, flood, earthquake, landslide, avalanche,\n\nadverse weather conditions or mechanical breakdown, provided that the event giving rise to such cancellation occurs, or is only announced, after the Covered Trip is booked or this Insurance is effected, whichever the later;\n\nMajor damage rendering uninhabitable the accommodation in which the Insured had previously booked to reside during a Covered Trip.\n\nThe Insured shall furnish the evidence, documents or certificates of the event, which caused the journey to be cancelled.\n\nExclusions Applicable:\n\nThe Company shall not be liable for claims resulting from:\n\na) Childbirth, pregnancy or any medical complications resulting there from within 2 months of the estimated date of delivery;\n\nb) any condition or set of circumstances known to an Insured at the time the Trip was booked or this Insurance was effected whichever is the latter, where such condition or set of circumstances could reasonably have been expected to give rise to the cancellation or curtailment of the Insured’s Covered Trip;\n\nc) lack or reasonable care taken over means of travel, route or departure time.\n\n7) Travel and Stay over of one immediate family member:\n\nShould the Insured be hospitalized for more than seven days, the Company will meet the following costs in respect of an immediate family member or a person appointed by the insured and having the same country of residence as the member, considering the Insured was travelling alone:\n\n- Economy air transport ticket or 1st Class rail ticket to the place of hospitalization.\n\n- Accommodation expenses there, up to a limit of USD 100 per day for a maximum of 10 days.\n\n8) Loss of Passport:\n\nIn case of loss of the Insured's passport, while abroad, the Company will take charge of the expenses of the replacements necessary for obtaining a new passport or equivalent consular document.\n\nThe maximum limit of the expenses for this benefit will be USD 300.\n\n9) Connection services:\n\nWhilst travelling abroad, the Insured will be entitled"
+      ],
+      "retrieved": [
+        {
+          "doc_name": "Domestic-Air-Travel-Policy-Wording.pdf",
+          "page": 1,
+          "section": "GENERAL",
+          "score": 0.8674
+        },
+        {
+          "doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf",
+          "page": 4,
+          "section": "EXCLUSIONS APPLICABLE TO LOSS OF BAGGAGE CHECKED-IN:",
+          "score": 0.84
+        },
+        {
+          "doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf",
+          "page": 5,
+          "section": "CONDITIONS AND LIMITATIONS FOR DELAYED DEPARTURE:",
+          "score": 0.8395
+        }
+      ],
+      "latency_ms": {
+        "embedding": 352.3,
+        "retrieval": 52.7,
+        "llm": 826.7,
+        "total": 1231.8
+      },
+      "usage": {
+        "input_tokens": 1786,
+        "output_tokens": 146,
+        "cost_usd": 0.000356
+      },
+      "abstain_correct": true
+    },
+    {
+      "id": "S07",
+      "category": "simple_factual",
+      "question": "How much does the motor policy pay for medical expenses after an accident?",
+      "expected_behavior": "answer",
+      "reference_answer": "Under Section III, the company pays reasonable medical expenses not exceeding Rs. 700 per accident for bodily injury to the insured or any occupant of the motor car resulting directly from an accident to the car.",
+      "reference_sources": [
+        {
+          "doc_name": "Motor-Insurance-Policy-Wording.pdf",
+          "pages": [
+            1
+          ]
+        }
+      ],
+      "verified": true,
+      "error": null,
+      "request_id": "0b6a5f5077254f00903255fbc0a81698",
+      "answer": "I don't have enough information in the policy documents to answer this question confidently, so I'm not going to guess.",
+      "abstained": true,
+      "contexts": [
+        "Insured is fined or convicted for this cause.\n\nj) Intoxication or poisoning from the consumption of foodstuff.\n\nk) Injuries that are a consequence of surgical operations or medical treatments not brought about by an accident covered by the policy.\n\nl) Accident as a result of any kind of loss of consciousness, illnesses of any kind, fainting fits, syncope, strokes, epilepsy or epileptiforms.\n\n1.2 The consequences of accidents that occurred prior to the coming into force of this insurance are also excluded, despite the fact that they become apparent during its lifetime, as well as the consequences or after-effects of an accident covered which become apparent after the three hundred and sixty-five days subsequent to the date on which it occurred.\n\n1.3 Unless expressly included in a specific Plan and subject to payment of the relevant surcharge Premium, the consequences of the following are excluded from the guarantee object of this contract:\n\na) Engaging in the following sports: motor racing or motorcycle racing in any of its modes, big game hunting, underwater diving using artificial lung, navigation in international waters in craft not intended for the public transport of passengers, horse riding, climbing, pot holing, boxing, wrestling in any of its modes, martial arts, parachuting, hot air ballooning, free falling, gliding and, in general, any sport or recreational activity that is notoriously dangerous.\n\nb) Participation in competitions or tournaments organised by sporting federations or similar organisations.\n\nc) The use, as a passenger or crew, of means of air navigation not authorised for the public transport of travellers, as well as helicopters.\n\nd) Accidents due to a physical or manual risk activity (paid or not) such as: driving of vehicles, use of machinery, loading and unloading, work in heights/levelling or confined locations, assembly of machinery, undertaking work on floating or underwater/sub-aquatic platforms, mines or quarries, use of chemical substances, laboratories of any kind, and any other dangerous activities.\n\n21) Emergency Medical Evacuation\n\nIn the event of an accident or sudden illness, that is not pre-existing and which is acute, the Company will take charge of transferring the Insured to a properly equipped health centre or repatriating to his/her usual country of residence.\n\nThe Assistance Company’s medical team will maintain the telephone contacts necessary with the doctors attending to the Insured and will decide which health centre the Insured is transferred to or whether repatriation is necessary, depending on the situation or gravity of the state the latter",
+        "or being affected by intoxicating liquor or drug or drugs, venereal disease or insanity, child birth or pregnancy, abortion or miscarriage or any complications and/or sequela arising from the forgoing.\n\niv) The Insured engaging in flying or air travel of any kind (other than as a passenger in any fully licensed passenger carrying aircraft and/or helicopter but not as a member of the crew and not for purpose of undertaking any trade or technical operation therein), polo, steeplechasing, professional football, mountaineering necessitating the use of ropes or guides, winter sports, riding or driving in any kind of race speed or during test or practice thereof, or occupational use of power driven woodworking machinery.\n\n3. In the event of any accident or disablement hereby Insured against happening to an Insured person notice thereof in writing shall be given to the Company within fourteen days of the occurrence of the accident. The Insured or his legal personal representatives shall, at his or their own expense, forward to the Company, within the space of seven days after demand, a written report from a medical attendant, who shall be a duly qualified and registered medical practitioner, approved by the Company, of the facts of the case and the nature and extent of the injuries received or of the disease, and generally all such information in support of the claim as the Company shall reasonably require, and in case of loss of sight or amputation occurring more than fourteen days after the accident, notice as aforesaid must be given within one calendar month of such loss of sight or amputation. In the case of a claim for death or permanent disablement unless otherwise stated all sums payable hereunder shall be payable within one calendar month after, such personal injury and the cause and result thereof shall have been proved to the satisfaction of the Company and such information as is required by the conditions of this Policy shall have been furnished, and in the case ofa claim for temporary disablement only upon the termination of such disablement. No sum payable under this Policy shall carry interest, and the Company shall cease to be liable for any such sum unless claimed within one year after it has become due.\n\n4. If required by the Company, the Medical, Surgical, or other Agent of the Company shall, in case of any accident to an Insured Person be admitted at all reasonable times to see and examine the nature of the injury sustained by the Insured Person whilst the Insured Person is suffering from the effects of the same, and in the event of death to make a postmortem",
+        "the permanent impairment of the Insured’s physical capabilities, provided such impairment occurs within one year of the accident.\n\nTable of Benefits: Benefits (expressed in percentage of Sum Insured):\n\nContingency Per Cent of Accidental Death Sum Insured Payable 1. Accidental Death 100% 2. Loss of two limbs or both eyes or one 100% Limb and one eye 3. Loss of speech and hearing (both ears) 100% 4. Loss of speech 50% 3. Loss of arm above the elbow 50% 4. Loss of arm below the elbow 45% 5. Permanent total deafness (both ears) 50% 6. Permanent total deafness (one ear) 25% 7. Loss of one eye 50% 8. Loss of thumb 17.5% 9. Loss of index finger 7.5% 10. Loss of any other finger 5% 11. Loss of leg above knee 50% 12. Loss of leg below knee 35% 13.Loss of great toe 5% 14. Loss of any other toe 3% 15. Other permanent total disablement 5%\n\nExclusions - Personal Accident: What It Does Not Cover? The Company shall not be liable to make any payment under this benefit in connection with or in respect of any expenses whatsoever incurred by the Insured in connection with or in respect of:\n\n1. Accidents due to mental disorders or disturbances of consciousness, strokes, fits or convulsions which affect the entire body and pathological disturbances caused by mental reaction to the same; 2. Damage to health caused by curative measures, radiations, infection, poisoning except where these arise from an accident; 3. Any payment under this benefit whereby the Company’s liability would exceed the sum payable in the event of death; 4. Any other claim after a claim for death has been admitted by the Company and becomes payable; 5. Any claim which arises out of an accident connected with the operation of an aircraft or which occurs during parachuting except when the Insured is flying as a passenger on a multi-engine, commercial aircraft; 6. Any claim arising out of an accident related to pregnancy or childbirth, venereal Disease or infirmity; 7. Any claim related directly or indirectly to any disease, physical defect, infirmity or illness which existed before the start of trip; 8. Any claim if the Ins"
+      ],
+      "retrieved": [
+        {
+          "doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf",
+          "page": 11,
+          "section": "CONDITIONS AND LIMITATIONS FOR DELAYED DEPARTURE:",
+          "score": 0.839
+        },
+        {
+          "doc_name": "Personal-Accident-Insurance-Policy-Wording.pdf",
+          "page": 2,
+          "section": "CONDITIONS",
+          "score": 0.8346
+        },
+        {
+          "doc_name": "Domestic-Air-Travel-Policy-Wording.pdf",
+          "page": 4,
+          "section": "WE/US/OUR:",
+          "score": 0.8345
+        }
+      ],
+      "latency_ms": {
+        "embedding": 48.2,
+        "retrieval": 21.0,
+        "llm": 4810.8,
+        "total": 4880.2
+      },
+      "usage": {
+        "input_tokens": 1775,
+        "output_tokens": 95,
+        "cost_usd": 0.000336
+      },
+      "abstain_correct": false
+    },
+    {
+      "id": "S10",
+      "category": "simple_factual",
+      "question": "What deductible applies to earthquake losses under the home insurance policy?",
+      "expected_behavior": "answer",
+      "reference_answer": "Each and every loss caused by earthquake (other than loss or damage by fire caused by earthquake) is subject to a deductible of Rs. 15,000. This excess clause does not apply to goods or materials stored or lying in the open.",
+      "reference_sources": [
+        {
+          "doc_name": "Home-Insurance-Policy-Wording.pdf",
+          "pages": [
+            13
+          ]
+        }
+      ],
+      "verified": true,
+      "error": null,
+      "request_id": "f30ec722d77849f1b3a1e4c35435cfbb",
+      "answer": "A deductible of Rs.15,000 applies to earthquake losses. [1]",
+      "abstained": false,
+      "contexts": [
+        "of the Company shall have previously been obtained and any additional premium required by the Company has been paid.\n\nProvided also that the Premises mentioned in the Schedule shall not include any yard, garden, out building ; or other appurtenances unless speciffically included in the Schredule hereto.\n\nAuthorised Insurer\n\nAttached to and forming part of the Policy No. —\n\n= EARTHQUAKE CLAUSES\n\n(1) EXCESS CLAUSE It is understood and agreed that each and every loss under the Policy caused by Earthquake (other than loss or damage by Fire so caused) shall be subject to a deductible of Rs.15,000/-\n\nThe words in brackets to be omitted if loss or damage by Fire caused by Earthquake in not covered as per the Special Provision to Special Condition No.4\n\nN.B. This clause is not applicable to goods and/or materials stored or lying in the open.\n\n(2) ONUS OF PROOF CLAUSE In the event of the Insured making any claim for loss or damage under this Policy he must (if so required by the Company) prove that the loss or damage was occasioned by or through or in consequence of earthquake.\n\nENDORSEMENT\n\nThe following Endorsement wordings shall be obligatory in all cases where earthquake risks are included by means of the Endorsement of an ordinary fire policy:-\n\n(1) WHERE EARTHQUAKE FIRE COVER IS GRANTED: “In consideration of the payment by the insured to the company of the name of additional premium, the Company agrees notwithstanding what is stated in the printed conditions of this policy to the contrary, that this insurance covers ldss ordamage by fire to any of the property insured by this policy occasioned by or through or in consequence ofearthquake”. (2) WHERE EARTHQUAKE SHOCK RISK IS ALSO INCLUDED: “In consideration of the payment by the insured to the company of the sum of = _____additional premium, the Company agrees notwithstanding what is stated in the printed conditions of this policy to the contrary, that this insurance covers loss or damage (including loss or damage by FIRE) to any of the property insured by this policy occasioned by or through or in consequence ofearthquake”.\n\nProvided always that all the conditions of this policy shall apply (except in so far as they may el be hereby expressly varied) and that any reference therein to loss or damage by fire shall be deemed to apply also to loss or damage directly caused by any of the perils which this insurance extends to",
+        "customary short period scale for the time and said insurance has been in force. ‘\n\nVv If the property hereby insured shall at the breaking out of any fire or at the commencement ofany destruction of or damage to such property by any other peril insured against by this Endorsement be collectively ofgreater value than.the sum insured thereon, the Insured shall be considered as being his own insurer for the difference and shall bear a ratable share ofthe amount of the loss accordingly. Every item ifmore than one, ofme Policy shall be separately subject to this condition:\n\n: PROVIDED that it is hereby further expressly agreed and declared that - (D All the Conditions of this Policy shall apply im allrespects to die insurance granted by this extension save in so far as the same are expressly varied by the above Special Conditions and any reference of fire in the : Conditions of the Policy shall be deemed to include the perils hereby insured against. (2) Theof theSpecialPolicyConditionsshall applyhereinin allshallrespectsapplytoonlythe toinsurancethe insurancegrantedgrantedby thebyPolicythis extensionas if this andEndorsementthe Conditionshad ; : not been made thereon. :\n\nTAP March 2013 :\n\n:\n\n. IAP-PC-S01 ;\n\nt f\n\nFORM A\n\nAttactied to PouCy MO.EE\n\nGodowns A. Warranted that during the currency of this policy, no goods other than piece-goods, umbrellas, umbrella fittings, ce yams, and/or twist and all textile fabrics in bales and/or cases and/or metals in blocks, slabs or otherwise un- manufactured and/or ores, be stored in the building(s) to which the insurance applies.\n\nPieces and parcels of old iron and other metals which can no longer be used as manufactured goods and are tobe melted and worked up again,may be deemed to be and be rated as ‘Metals in blocks or slabs.” Tin and Teme Plates and Sheets are not to be deemed, unmanufactured metals.\n\nB. Warranted that, during the currency of this policy, neither hazardous goods be stored nor hazardous trade or process be carried on in the building(s) to which this insurance applies.\n\nC. Warranted that, during the currency of this policy, no cotton and other vegetable fibre, jute, coir, celluloid or celluloid goods or inflammable liquid having a flash point below 150°F (65\"C) (close test) or paints or",
+        "policy shall apply (except in so far as they may el be hereby expressly varied) and that any reference therein to loss or damage by fire shall be deemed to apply also to loss or damage directly caused by any of the perils which this insurance extends to include by virtue ofthis Endorsement.\n\nATMOSPHERIC DISTURBANCE CLAUSE\n\nIt is hereby declared and agreed that notwithstanding anything herein contained to the contrary the insurance by (Iter NOS. ...:s:sesesssessesesesessseesesesesensseseeeese Of) this policy shall, subject to the special conditions hereinafter contained, extend to include:-\n\nLOSS OR DAMAGE to the property described in the schedule directly caused by:-\n\nA. Hail, Snow, Wind, Hurricane, Cyclone, Tornado or Typhoon; and/or\n\nB. Rain, provided the building(s) in respect of which the claim is made or containing the property in respect of which the claim is made is so damaged by any of the perils specified in A supra as to admit rain water to ; the interior of the said building(s); and/or\n\nC. Flood, which shall mean:-\n\n1. The overflowing or deviation from their normal channels of either natural or artificial water courses :\n\nand :\n\n2. Any flow sf accumulation of water on the ground except when such flow or accumulation be of water emitted from any water supply main tap, pipe, valve or the like.\n\nProvided nothing herein shall be deemed to cover stocks &/or contents in open &/or in open sided sheds &/or in open side buildings, underground tanks in the open, containing solvents, fuel, oils, chemicals or any otherliquid.\n\nProvided alvvays that all the condition of this policy shall apply (except in so far as they may be hereby expressly varied) and that any reference therein to loss or damage by fire shall be deemed to apply also to loss or damage ~ directly caused by any of the perils which this insurance extends to include by_virtue of the above mentioned clause.\n\nNo consequential loss or damage of any kind or description, nor any loss for damage caused by confiscation wilful; destruction by Government or any Municipal or Local Authority is covered under this policy.\n\nIn the event of the Insured making any claim for loss or damage under this policy in respect of the above mentioned perils they, must (if so required by the Company) prove that the loss or damage was occasioned by or through or in consequence of the said perils"
+      ],
+      "retrieved": [
+        {
+          "doc_name": "Home-Insurance-Policy-Wording.pdf",
+          "page": 12,
+          "section": "BURGLARY AND HOUSE BREAKING ENDORSEMENT",
+          "score": 0.8651
+        },
+        {
+          "doc_name": "Home-Insurance-Policy-Wording.pdf",
+          "page": 10,
+          "section": "= SPECIAL CONDITIONS APPLICABLE TO THIS EXTENSION ”",
+          "score": 0.8296
+        },
+        {
+          "doc_name": "Home-Insurance-Policy-Wording.pdf",
+          "page": 13,
+          "section": "ENDORSEMENT",
+          "score": 0.8273
+        }
+      ],
+      "latency_ms": {
+        "embedding": 1063.4,
+        "retrieval": 30.1,
+        "llm": 758.1,
+        "total": 1851.7
+      },
+      "usage": {
+        "input_tokens": 1769,
+        "output_tokens": 153,
+        "cost_usd": 0.000356
+      },
+      "abstain_correct": true
+    },
+    {
+      "id": "C01",
+      "category": "complex_conditional",
+      "question": "What must the insured do after a motor accident?",
+      "expected_behavior": "answer",
+      "reference_answer": "The motor policy does not list specific claim documents. Its conditions require the insured to give written notice to the company immediately after any accident, loss or damage; to forward every letter, claim, writ, summons or legal process to the company immediately on receipt; to give written notice of any impending prosecution, inquest or fatal inquiry; to provide all information and assistance the company requires; and, in case of theft or other criminal act, to notify the police immediately and cooperate in securing conviction of the offender.",
+      "reference_sources": [
+        {
+          "doc_name": "Motor-Insurance-Policy-Wording.pdf",
+          "pages": [
+            2
+          ]
+        }
+      ],
+      "verified": true,
+      "error": null,
+      "request_id": "3dd0ae8defa74b908feb1b095f0962bd",
+      "answer": "The insured must give written notice to the Company within fourteen days of the motor accident and, upon the Company’s demand, provide a written report from a qualified medical practitioner within seven days. [1]",
+      "abstained": false,
+      "contexts": [
+        "or being affected by intoxicating liquor or drug or drugs, venereal disease or insanity, child birth or pregnancy, abortion or miscarriage or any complications and/or sequela arising from the forgoing.\n\niv) The Insured engaging in flying or air travel of any kind (other than as a passenger in any fully licensed passenger carrying aircraft and/or helicopter but not as a member of the crew and not for purpose of undertaking any trade or technical operation therein), polo, steeplechasing, professional football, mountaineering necessitating the use of ropes or guides, winter sports, riding or driving in any kind of race speed or during test or practice thereof, or occupational use of power driven woodworking machinery.\n\n3. In the event of any accident or disablement hereby Insured against happening to an Insured person notice thereof in writing shall be given to the Company within fourteen days of the occurrence of the accident. The Insured or his legal personal representatives shall, at his or their own expense, forward to the Company, within the space of seven days after demand, a written report from a medical attendant, who shall be a duly qualified and registered medical practitioner, approved by the Company, of the facts of the case and the nature and extent of the injuries received or of the disease, and generally all such information in support of the claim as the Company shall reasonably require, and in case of loss of sight or amputation occurring more than fourteen days after the accident, notice as aforesaid must be given within one calendar month of such loss of sight or amputation. In the case of a claim for death or permanent disablement unless otherwise stated all sums payable hereunder shall be payable within one calendar month after, such personal injury and the cause and result thereof shall have been proved to the satisfaction of the Company and such information as is required by the conditions of this Policy shall have been furnished, and in the case ofa claim for temporary disablement only upon the termination of such disablement. No sum payable under this Policy shall carry interest, and the Company shall cease to be liable for any such sum unless claimed within one year after it has become due.\n\n4. If required by the Company, the Medical, Surgical, or other Agent of the Company shall, in case of any accident to an Insured Person be admitted at all reasonable times to see and examine the nature of the injury sustained by the Insured Person whilst the Insured Person is suffering from the effects of the same, and in the event of death to make a postmortem",
+        "Insured is fined or convicted for this cause.\n\nj) Intoxication or poisoning from the consumption of foodstuff.\n\nk) Injuries that are a consequence of surgical operations or medical treatments not brought about by an accident covered by the policy.\n\nl) Accident as a result of any kind of loss of consciousness, illnesses of any kind, fainting fits, syncope, strokes, epilepsy or epileptiforms.\n\n1.2 The consequences of accidents that occurred prior to the coming into force of this insurance are also excluded, despite the fact that they become apparent during its lifetime, as well as the consequences or after-effects of an accident covered which become apparent after the three hundred and sixty-five days subsequent to the date on which it occurred.\n\n1.3 Unless expressly included in a specific Plan and subject to payment of the relevant surcharge Premium, the consequences of the following are excluded from the guarantee object of this contract:\n\na) Engaging in the following sports: motor racing or motorcycle racing in any of its modes, big game hunting, underwater diving using artificial lung, navigation in international waters in craft not intended for the public transport of passengers, horse riding, climbing, pot holing, boxing, wrestling in any of its modes, martial arts, parachuting, hot air ballooning, free falling, gliding and, in general, any sport or recreational activity that is notoriously dangerous.\n\nb) Participation in competitions or tournaments organised by sporting federations or similar organisations.\n\nc) The use, as a passenger or crew, of means of air navigation not authorised for the public transport of travellers, as well as helicopters.\n\nd) Accidents due to a physical or manual risk activity (paid or not) such as: driving of vehicles, use of machinery, loading and unloading, work in heights/levelling or confined locations, assembly of machinery, undertaking work on floating or underwater/sub-aquatic platforms, mines or quarries, use of chemical substances, laboratories of any kind, and any other dangerous activities.\n\n21) Emergency Medical Evacuation\n\nIn the event of an accident or sudden illness, that is not pre-existing and which is acute, the Company will take charge of transferring the Insured to a properly equipped health centre or repatriating to his/her usual country of residence.\n\nThe Assistance Company’s medical team will maintain the telephone contacts necessary with the doctors attending to the Insured and will decide which health centre the Insured is transferred to or whether repatriation is necessary, depending on the situation or gravity of the state the latter",
+        "the permanent impairment of the Insured’s physical capabilities, provided such impairment occurs within one year of the accident.\n\nTable of Benefits: Benefits (expressed in percentage of Sum Insured):\n\nContingency Per Cent of Accidental Death Sum Insured Payable 1. Accidental Death 100% 2. Loss of two limbs or both eyes or one 100% Limb and one eye 3. Loss of speech and hearing (both ears) 100% 4. Loss of speech 50% 3. Loss of arm above the elbow 50% 4. Loss of arm below the elbow 45% 5. Permanent total deafness (both ears) 50% 6. Permanent total deafness (one ear) 25% 7. Loss of one eye 50% 8. Loss of thumb 17.5% 9. Loss of index finger 7.5% 10. Loss of any other finger 5% 11. Loss of leg above knee 50% 12. Loss of leg below knee 35% 13.Loss of great toe 5% 14. Loss of any other toe 3% 15. Other permanent total disablement 5%\n\nExclusions - Personal Accident: What It Does Not Cover? The Company shall not be liable to make any payment under this benefit in connection with or in respect of any expenses whatsoever incurred by the Insured in connection with or in respect of:\n\n1. Accidents due to mental disorders or disturbances of consciousness, strokes, fits or convulsions which affect the entire body and pathological disturbances caused by mental reaction to the same; 2. Damage to health caused by curative measures, radiations, infection, poisoning except where these arise from an accident; 3. Any payment under this benefit whereby the Company’s liability would exceed the sum payable in the event of death; 4. Any other claim after a claim for death has been admitted by the Company and becomes payable; 5. Any claim which arises out of an accident connected with the operation of an aircraft or which occurs during parachuting except when the Insured is flying as a passenger on a multi-engine, commercial aircraft; 6. Any claim arising out of an accident related to pregnancy or childbirth, venereal Disease or infirmity; 7. Any claim related directly or indirectly to any disease, physical defect, infirmity or illness which existed before the start of trip; 8. Any claim if the Ins"
+      ],
+      "retrieved": [
+        {
+          "doc_name": "Personal-Accident-Insurance-Policy-Wording.pdf",
+          "page": 2,
+          "section": "CONDITIONS",
+          "score": 0.8801
+        },
+        {
+          "doc_name": "Policy-Wording-ScheduleEx.-Countries.pdf",
+          "page": 11,
+          "section": "CONDITIONS AND LIMITATIONS FOR DELAYED DEPARTURE:",
+          "score": 0.8738
+        },
+        {
+          "doc_name": "Domestic-Air-Travel-Policy-Wording.pdf",
+          "page": 4,
+          "section": "WE/US/OUR:",
+          "score": 0.863
+        }
+      ],
+      "latency_ms": {
+        "embedding": 71.7,
+        "retrieval": 29.7,
+        "llm": 1623.7,
+        "total": 1725.3
+      },
+      "usage": {
+        "input_tokens": 1771,
+        "output_tokens": 1089,
+        "cost_usd": 0.000693
+      },
+      "abstain_correct": true
+    }
+  ]
+}

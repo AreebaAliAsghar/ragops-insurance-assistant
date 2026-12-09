@@ -1,0 +1,192 @@
+[
+  {
+    "id": "S01",
+    "category": "simple_factual",
+    "question": "What risks are covered under the motor insurance policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.9260428342229668,
+      "context_precision": 0.0,
+      "context_recall": 0.6666666666666666,
+      "answer_correctness": 0.8038865482368287
+    },
+    "latency_ms": {
+      "embedding": 2792.2,
+      "retrieval": 28.7,
+      "llm": 1326.5,
+      "total": 4147.5
+    }
+  },
+  {
+    "id": "S04",
+    "category": "simple_factual",
+    "question": "What is the maximum duration of a covered trip under the domestic air travel policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 1.0,
+      "context_precision": 0.699999999965,
+      "context_recall": 1.0,
+      "answer_correctness": 0.9764838098732689
+    },
+    "latency_ms": {
+      "embedding": 195.5,
+      "retrieval": 38.5,
+      "llm": 1073.9,
+      "total": 1308.1
+    }
+  },
+  {
+    "id": "S07",
+    "category": "simple_factual",
+    "question": "How much does the motor policy pay for medical expenses after an accident?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.5257841905365738,
+      "context_precision": 0.249999999975,
+      "context_recall": 1.0,
+      "answer_correctness": 0.4498260607848621
+    },
+    "latency_ms": {
+      "embedding": 142.8,
+      "retrieval": 41.3,
+      "llm": 1047.5,
+      "total": 1231.7
+    }
+  },
+  {
+    "id": "S10",
+    "category": "simple_factual",
+    "question": "What deductible applies to earthquake losses under the home insurance policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.9508198627220542,
+      "context_precision": 0.9999999999,
+      "context_recall": 1.0,
+      "answer_correctness": 0.5940539991536204
+    },
+    "latency_ms": {
+      "embedding": 175.1,
+      "retrieval": 26.1,
+      "llm": 10310.2,
+      "total": 10511.5
+    }
+  },
+  {
+    "id": "C01",
+    "category": "complex_conditional",
+    "question": "What must the insured do after a motor accident?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.8,
+      "answer_relevancy": 0.9501345307354953,
+      "context_precision": 0.0,
+      "context_recall": 0.0,
+      "answer_correctness": 0.19269430513705266
+    },
+    "latency_ms": {
+      "embedding": 66.2,
+      "retrieval": 36.3,
+      "llm": 18528.8,
+      "total": 18631.5
+    }
+  },
+  {
+    "id": "C04",
+    "category": "complex_conditional",
+    "question": "Is damage to car tyres and battery covered by the motor policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.7031613710198575,
+      "context_precision": 0.3333333333,
+      "context_recall": 1.0,
+      "answer_correctness": 0.9846974511640473
+    },
+    "latency_ms": {
+      "embedding": 45.9,
+      "retrieval": 19.7,
+      "llm": 18584.3,
+      "total": 18650.0
+    }
+  },
+  {
+    "id": "X01",
+    "category": "cross_document",
+    "question": "What is the difference between domestic and international travel insurance coverage?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.7857142857142857,
+      "answer_relevancy": 0.8606296035997506,
+      "context_precision": 0.0,
+      "context_recall": 0.8333333333333334,
+      "answer_correctness": 0.624525134668272
+    },
+    "latency_ms": {
+      "embedding": 79.2,
+      "retrieval": 21.5,
+      "llm": 20743.8,
+      "total": 20844.7
+    }
+  },
+  {
+    "id": "X05",
+    "category": "cross_document",
+    "question": "Which UBL policies cover flood damage?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 1.0,
+      "answer_relevancy": 0.7869672844526304,
+      "context_precision": 0.0,
+      "context_recall": 0.3333333333333333,
+      "answer_correctness": 0.6348835475949575
+    },
+    "latency_ms": {
+      "embedding": 145.9,
+      "retrieval": 38.2,
+      "llm": 19913.1,
+      "total": 20097.5
+    }
+  },
+  {
+    "id": "E02",
+    "category": "exclusions_limitations",
+    "question": "What is not covered under the emergency accidental medical benefit of the domestic air travel policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": NaN,
+      "answer_relevancy": 0.8746519231303281,
+      "context_precision": 0.0,
+      "context_recall": 0.5,
+      "answer_correctness": 0.9583468698273394
+    },
+    "latency_ms": {
+      "embedding": 45.9,
+      "retrieval": 19.3,
+      "llm": 18853.4,
+      "total": 18918.7
+    }
+  },
+  {
+    "id": "E03",
+    "category": "exclusions_limitations",
+    "question": "What are the general exceptions of the motor insurance policy?",
+    "abstained": false,
+    "scores": {
+      "faithfulness": 0.9523809523809523,
+      "answer_relevancy": 0.9428784364849395,
+      "context_precision": 0.0,
+      "context_recall": 0.375,
+      "answer_correctness": 0.6013274580191972
+    },
+    "latency_ms": {
+      "embedding": 39.6,
+      "retrieval": 16.3,
+      "llm": 19305.9,
+      "total": 19362.0
+    }
+  }
+]

@@ -193,8 +193,8 @@ python scripts/ragas_eval.py --judge-model gemini-3.1-flash-lite
 **3. Run an experiment.** Collect answers from another collection or another `top_k`, score them, then build the comparison table.
 
 ```
-python evaluation/run_eval.py --ids S01,S04,S07,S10,C01 --collection policies_c256_o10 --top-k 5 --delay 60 --out evaluation/results/tmp/exp_c256_o10_k5.json
-python scripts/ragas_eval.py --judge-model gemini-3.1-flash-lite --input evaluation/results/tmp/exp_c256_o10_k5.json --output evaluation/results/tmp/ragas_exp_c256_o10_k5.json
+python evaluation/run_eval.py --ids S01,S04,S07,S10,C01 --collection policies_c256_o10 --top-k 5 --delay 60 --out evaluation/results/experiments/exp_c256_o10_k5.json
+python scripts/ragas_eval.py --judge-model gemini-3.1-flash-lite --input evaluation/results/experiments/exp_c256_o10_k5.json --output evaluation/results/experiments/ragas_exp_c256_o10_k5.json
 python scripts/summarize_experiments.py
 ```
 
@@ -228,6 +228,18 @@ Grafana opens with the **RAG System Overview** dashboard already loaded. It show
 Every service writes structured JSON logs with a timestamp, the service name, a request ID that follows the request from service to service, processing times and errors. Promtail ships them to Loki, so you can search them all from Grafana. API keys and full prompts are never logged.
 
 Prometheus has three alerts: **HighLatency**, **HighErrorRate** and **ServiceDown**.
+
+### Live monitoring URL
+
+The live Grafana link is served from the demo machine through a Cloudflare tunnel, so it works while the system is running for the demonstration. Grafana Cloud was not an option for us, because its pages fail to load from Pakistan. To open your own live link after starting the stack:
+
+```
+cloudflared tunnel --url http://localhost:3000
+```
+
+The command prints a public `trycloudflare.com` address. The same link gives both the dashboards and the centralized logs (Grafana Explore with the Loki data source, for example `{service="query"}`). A new address is generated each time the tunnel starts, so the current one is shared at demo time.
+
+For anyone viewing the project when the demo machine is off, the [screen_shot](screen_shot) folder has captures of every dashboard panel taken under load, the Loki logs, all three alerts and the Prometheus targets. The dashboard itself is stored as code in `monitoring/grafana/provisioning/dashboards/rag-overview.json` and loads automatically on `docker compose up`.
 
 ## Repository layout
 
