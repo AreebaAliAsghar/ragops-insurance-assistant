@@ -74,6 +74,26 @@ This is the "document versioning and incremental indexing" bonus feature.
 `{"status": "failed", "reason": ...}` result, logged as JSON and counted in `rag_ingestion_failures_total{reason}`.
 Calls to the embedding service are batched (32 chunks) with a timeout and bounded retries.
 
+### 2.6 Online availability during ingestion (section 5.1)
+
+`scripts/ingest_availability_test.py` checks that indexing new documents does not interrupt queries. It sends a
+question through the gateway every 25 s, starts a full ingestion of all five PDFs into a fresh scratch collection
+(real parsing, OCR, embedding and Qdrant writes on the same embedding replicas and Qdrant cluster the query service
+uses), keeps asking until ingestion finishes, then deletes the scratch collection. Results:
+`evaluation/results/ingestion_availability.txt`.
+
+| Phase | Queries | Succeeded | Median latency | Max latency | Median embedding plus retrieval |
+|---|---|---|---|---|---|
+| Before ingestion | 3 | 3 | 1.05 s | 1.28 s | 106 ms |
+| During ingestion (190 s, 77 chunks, 3 OCR documents) | 8 | 8 | 0.99 s | 1.48 s | 100 ms |
+| After ingestion | 2 | 2 | 1.37 s | 1.41 s | 88 ms |
+
+Every query during ingestion returned HTTP 200 with no measurable slowdown, including embedding and retrieval, the
+two stages that share resources with ingestion. Three design choices make this work: ingestion is a separate
+service, it processes at most two documents at a time, and it writes new chunks before deleting old ones, so a
+document being re-indexed is never missing from search. One question (S08) abstained, as it also did in the baseline
+run (section 5), so this is not caused by ingestion.
+
 ## 3. Vector store
 
 Qdrant runs as a 3 node Raft cluster. Every collection is created with 3 shards and a replication factor of 2, so each
