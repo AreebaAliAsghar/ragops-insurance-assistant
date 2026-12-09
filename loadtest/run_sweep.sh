@@ -51,10 +51,17 @@ for replicas in 1 2 4; do
     spawn_rate=$users
     if [ "$spawn_rate" -gt 20 ]; then spawn_rate=20; fi
     echo "--- users=$users replicas=$replicas (spawn-rate=$spawn_rate, run-time=$RUN_TIME) ---"
+    start_ts=$(date +%s)
     python -m locust -f loadtest/locustfile.py --host http://localhost:8080 \
       --users "$users" --spawn-rate "$spawn_rate" --run-time "$RUN_TIME" --headless \
       --csv "$RESULTS_DIR/u${users}_replicas${replicas}" \
       || echo "(run finished with errors -- expected at high concurrency, see CSV for details)"
+    end_ts=$(date +%s)
+    # Section 8 also asks for CPU/memory utilization per run -- pulled from
+    # Prometheus's self-reported rag_process_cpu_percent/memory_bytes
+    # metrics (already being scraped) for this run's exact time window.
+    python loadtest/capture_resources.py "$MODE" "$users" "$replicas" "$start_ts" "$end_ts" \
+      || echo "(resource capture failed -- is Prometheus up at localhost:9090?)"
   done
 done
 
