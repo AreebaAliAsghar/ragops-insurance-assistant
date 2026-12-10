@@ -160,7 +160,7 @@ LLM_MODE=stub docker compose up -d --scale query=4
 
 Always report stub-mode results separately from real end-to-end numbers
 (see `loadtest/results/real/` vs `loadtest/results/stub/`, and
-`docs/technical_report_online.md` section 4).
+`technical_report_online.md` in the repository root, section 4).
 
 ### Fault-injecting an unavailable LLM
 

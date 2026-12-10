@@ -2,7 +2,7 @@
 
 Ask a question about a real insurance policy and get an answer that points to the exact document and page it came from. If the policies don't contain the answer, the assistant says so instead of guessing.
 
-![System architecture](docs/architecture.svg)
+![System architecture](architecture.svg)
 
 ## How it works
 
@@ -156,7 +156,7 @@ Three of them (home, motor and personal accident) are scanned images, so the ing
 
 ## Evaluation questions and reference answers
 
-The evaluation set has 50 questions in [evaluation/dataset/eval_questions.json](evaluation/dataset/eval_questions.json), and every reference answer was checked by hand against the PDFs. You can read all of them, with their answers and source pages, in [docs/evaluation_questions.md](docs/evaluation_questions.md).
+The evaluation set has 50 questions in [evaluation/dataset/eval_questions.json](evaluation/dataset/eval_questions.json), and every reference answer was checked by hand against the PDFs. You can read all of them, with their answers and source pages, in [evaluation_questions.md](evaluation_questions.md).
 
 * 15 simple factual questions
 * 10 complex and conditional questions
@@ -250,7 +250,8 @@ For anyone viewing the project when the demo machine is off, the [screen_shot](s
 * `evaluation/` has the dataset, the answer collection script and the results.
 * `scripts/` has Ragas scoring, experiment summaries, dataset checks and fault tests.
 * `loadtest/` has the Locust scenario, the sweep script, the results and the graphs.
-* `docs/` has the architecture diagram, the API contracts, the evaluation questions and the technical reports.
+* The root folder holds the main deliverables: `architecture.svg` (the diagram), `technical_report_offline_evaluation.md` and `technical_report_online.md` (the technical report in two parts) and `evaluation_questions.md` (all 50 questions with reference answers).
+* `docs/` has the API contracts and the query API notes.
 
 ## Security
 
