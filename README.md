@@ -231,13 +231,17 @@ Prometheus has three alerts: **HighLatency**, **HighErrorRate** and **ServiceDow
 
 ### Live monitoring URL
 
-The live Grafana link is served from the demo machine through a Cloudflare tunnel, so it works while the system is running for the demonstration. Grafana Cloud was not an option for us, because its pages fail to load from Pakistan. To open your own live link after starting the stack:
+Live URL: **https://backside-disparity-disarm.ngrok-free.dev**
+
+The link is served from the demo machine through an ngrok tunnel with a fixed address, so it stays the same every time the tunnel starts and works whenever the system is running. On the first visit ngrok shows a short notice page; click **Visit Site** to reach Grafana. The same link gives both the dashboards and the centralized logs (Grafana Explore with the Loki data source, for example `{service="query"}`). Grafana Cloud was not an option for us, because its pages fail to load from Pakistan, and free cloud servers had no capacity.
+
+To serve the link after starting the stack:
 
 ```
-cloudflared tunnel --url http://localhost:3000
+ngrok http --url=backside-disparity-disarm.ngrok-free.dev 3000
 ```
 
-The command prints a public `trycloudflare.com` address. The same link gives both the dashboards and the centralized logs (Grafana Explore with the Loki data source, for example `{service="query"}`). A new address is generated each time the tunnel starts, so the current one is shared at demo time.
+Anyone running the project elsewhere can get a temporary public link with `cloudflared tunnel --url http://localhost:3000` instead.
 
 For anyone viewing the project when the demo machine is off, the [screen_shot](screen_shot) folder has captures of every dashboard panel taken under load, the Loki logs, all three alerts and the Prometheus targets. The dashboard itself is stored as code in `monitoring/grafana/provisioning/dashboards/rag-overview.json` and loads automatically on `docker compose up`.
 
